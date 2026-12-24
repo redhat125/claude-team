@@ -94,23 +94,24 @@ specialists. Finished work stays in git.
 Yes. Type `/btw` and your question.
 
 **Can I follow it on my phone?**
-Yes, but turn it on first. In the lead, type `/remote-control`. Or start the lead
-with it already on, in Terminal:
+Yes. Do README step A6 once, and every session you start after that appears in the
+Claude app under **Code**. Use the same Claude account on both. The first time,
+Claude Code may ask you to confirm.
 
-```bash
-claude --agent lead --remote-control
-```
-
-Then open the Claude app on your phone, signed in to the same account, tap
-**Code**, and choose the session. You can read the lead's reports, answer its
-questions and allow actions there. For background agents, expect their status
-rather than every step.
-
-To be told when it needs you, type `/config` in the lead and turn on the two
-settings that start with "Push when".
+You see one session, the lead's. You can read its reports, answer its questions and
+allow actions. For the specialists, expect their status rather than every step.
 
 The work still runs on your Mac. Keep it awake, online, and the Terminal window
 open.
+
+**Why is phone access not switched on by the installer?**
+Claude Code ignores that setting in a project's files, so that no project can open
+your computer to a phone without you. It has to be in your personal settings, which
+is what step A6 does.
+
+**I want only one session on my phone, not all.**
+Skip A6. Type `/remote-control` in that session, or start it with
+`claude --agent lead --remote-control`.
 
 **It has been quiet for a long time.**
 Look at the list under the typing box. If an agent is running, open it to see what

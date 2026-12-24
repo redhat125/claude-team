@@ -91,6 +91,17 @@ gh repo clone redhat125/claude-team ~/claude-team
 You never build a product inside this folder. It is the master copy that you
 install from.
 
+**A6. Turn on your phone (optional, once).** This lets you follow the work, answer
+the lead and get notifications in the Claude app. Terminal:
+
+```bash
+bash ~/claude-team/phone-setup.sh
+```
+
+It applies to **every** Claude Code session you start in Terminal on this
+computer, not only the team's. On a work computer, check that this is allowed. To
+turn it off, run the same line with ` off` at the end.
+
 ---
 
 ## Part B: once per project
@@ -235,11 +246,10 @@ directly. To return, choose `main` and press **Enter**.
 Use direct messages for small corrections. For a change of scope, plan or design,
 tell the lead, so that the reviewer checks against the new plan.
 
-**To follow it on your phone:** in the lead, type `/remote-control`. Then open the
-Claude app on your phone, tap **Code**, and choose the session. You can read
-reports, answer questions and allow actions there. Keep your Mac awake and the
-Terminal window open. For notifications, see
-[the FAQ](docs/FAQ.md#while-it-works).
+**To follow it on your phone:** open the Claude app, tap **Code**, and choose the
+session. You can read reports, answer questions and allow actions there. If you
+skipped step A6, first type `/remote-control` in the lead. Keep your Mac awake and
+the Terminal window open.
 
 ---
 
@@ -327,6 +337,7 @@ To change the team itself, see [Improving this team](docs/IMPROVE-THE-TEAM.md).
 | `team/docs/team/templates/` | Forms for the brief, spec, plan, status and release |
 | `prompts/` | The prompt that turns a chat into an idea file |
 | `install.sh` | Installs and updates the team in a project |
+| `phone-setup.sh` | Turns phone access on or off, once per computer |
 | `docs/` | The guides linked at the top |
 | `tests/test.sh` | Checks that the files fit together |
 | `.claude/skills/improve-team/` | The command for improving this repo |

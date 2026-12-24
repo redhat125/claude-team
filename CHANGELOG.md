@@ -1,5 +1,10 @@
 # Changes
 
+## 1.1.0 (2026-12-25)
+
+- New: phone-setup.sh turns on phone access and notifications once per computer
+- The installer shows a tip when phone access is off
+
 ## 1.0.0 (2026-12-25)
 
 First version.

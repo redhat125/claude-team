@@ -85,7 +85,27 @@ if bash "$here/install.sh" "$tmp/plain" > "$tmp/out" 2>&1; then fail "installed 
 if bash "$here/install.sh" "$tmp/nowhere" > "$tmp/out" 2>&1; then fail "installed into a missing folder"; fi
 pass "clear errors"
 
-# 10. Claude Code's own validator, when it is installed
+# 10. Phone setup: keeps other settings, can be undone, refuses a broken file
+export CLAUDE_CONFIG_DIR="$tmp/config"; mkdir "$CLAUDE_CONFIG_DIR"
+cfg="$CLAUDE_CONFIG_DIR/settings.json"
+echo '{"theme": "dark"}' > "$cfg"
+bash "$here/phone-setup.sh" > "$tmp/out"
+grep -q '"remoteControlAtStartup": true' "$cfg" && grep -q '"theme": "dark"' "$cfg" || fail "phone setup"
+bash "$here/install.sh" "$new" > "$tmp/out"
+if grep -q "Tip: to follow" "$tmp/out"; then fail "tip shown although phone access is on"; fi
+bash "$here/phone-setup.sh" > "$tmp/out"
+grep -q "Nothing to change" "$tmp/out" || fail "phone setup is not repeatable"
+bash "$here/phone-setup.sh" off > "$tmp/out"
+grep -q '"remoteControlAtStartup": false' "$cfg" || fail "phone setup off"
+bash "$here/install.sh" "$new" > "$tmp/out"
+grep -q "Tip: to follow" "$tmp/out" || fail "no tip although phone access is off"
+echo '{broken' > "$cfg"
+if bash "$here/phone-setup.sh" > "$tmp/out" 2>&1; then fail "accepted a broken settings file"; fi
+[ "$(cat "$cfg")" = '{broken' ] || fail "a broken settings file was changed"
+unset CLAUDE_CONFIG_DIR
+pass "phone setup"
+
+# 11. Claude Code's own validator, when it is installed
 if command -v claude >/dev/null 2>&1; then
   claude plugin validate "$new/.claude" > "$tmp/out" 2>&1 || { cat "$tmp/out"; fail "claude plugin validate"; }
   pass "Claude Code accepts the files"
