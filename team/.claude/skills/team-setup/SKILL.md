@@ -34,5 +34,4 @@ Get this repo ready for the team. Do not start any project work.
 
    Ask them to check in the "git status" list that no secret file is included.
 6. When they say it is done, confirm that the latest commit is on the remote.
-   Then tell them how to start an idea: type /exit, then in Terminal type
-   ./team.sh docs/ideas/<their file>.md
+   Then tell them to start with: /team-go docs/ideas/<their file>.md

@@ -111,4 +111,7 @@ fi
 echo
 echo "Next:"
 echo "  cd \"$PWD\""
-echo "  ./team.sh setup"
+echo "  claude --agent lead"
+echo "  then type: /team-setup"
+echo
+echo "Shortcut for the last two: ./team.sh setup"

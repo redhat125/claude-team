@@ -20,4 +20,5 @@ Close out: $ARGUMENTS
    remove one with unmerged work.
 7. Show the owner all of this and wait for a yes before changing CLAUDE.md.
 8. Commit in a docs pull request. Then tell the owner how to start the
-   next phase: type /exit, then in Terminal type ./team.sh <slug>
+   next phase in a fresh session: /exit, then claude --agent lead, then
+   /team-go <slug>

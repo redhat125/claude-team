@@ -13,16 +13,14 @@ below show what to expect. Yours will differ.
 
 ```bash
 cd ~/dev/book-lender
-./team.sh docs/ideas/book-lender.md
+claude --agent lead
 ```
 
-```text
-Do you want this session on your phone? (y/n): y
-```
-
-**Lead.** The team is installed and the setup is already done.
+**Lead.** The team is installed and `/team-setup` is already done.
 
 ```text
+You:   /team-go docs/ideas/book-lender.md
+
 Lead:  Starting at the idea stage. The short name is "book-lender".
        The researcher is checking what exists.
        (some time passes)
@@ -118,14 +116,14 @@ you to start fresh.
 
 ```bash
 cd ~/dev/book-lender
-./team.sh book-lender
+claude --agent lead
 ```
-
-You answer the phone question again, for this session only.
 
 **Lead.**
 
 ```text
+You:   /team-go book-lender
+
 Lead:  Phase 1 is done. Starting phase 2, reminders.
 ```
 

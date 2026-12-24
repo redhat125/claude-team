@@ -19,7 +19,7 @@ A new product needs its own repo. A new feature for an existing product goes in
 that product's repo, with its own idea file and short name.
 
 **Do I have to be in a certain folder?**
-Yes. Run `./team.sh` inside your project's folder. Never inside
+Yes. Start `claude --agent lead` inside your project's folder. Never inside
 `~/claude-team`.
 
 **Can I use the Claude desktop app instead of Terminal?**
@@ -40,11 +40,12 @@ You still do. That is Decision 2. It replaces plan mode.
 
 **What is `book-lender` or `<short-name>`?**
 A placeholder for your project's short name. The lead chooses it in the first run
-and tells you. To look it up, type `./team.sh` with nothing after it.
+and tells you. To look it up, open the folder `docs/projects/`, or type
+`/team-status` with nothing after it.
 
 **When do I use the file, and when the short name?**
-The file only the first time: `./team.sh docs/ideas/book-lender.md`. After that,
-always the short name: `./team.sh book-lender`.
+The file only the first time: `/team-go docs/ideas/book-lender.md`. After that,
+always the short name: `/team-go book-lender`.
 
 **Who writes `CLAUDE.md`?**
 The installer adds a short section. `/team-setup` fills it in. Later, the lead
@@ -67,8 +68,8 @@ page. They cannot open a private link or another chat.
 ## While it works
 
 **Do I type a command for every phase or stage?**
-No. One start does all of them. You type `./team.sh <short-name>` again only for
-the next phase, or after a break.
+No. `/team-go` does all of them. You type it again only after starting a fresh
+session.
 
 **Do I start the builder or reviewer myself?**
 No. The lead starts every agent.
@@ -93,27 +94,30 @@ specialists. Finished work stays in git.
 Yes. Type `/btw` and your question.
 
 **Can I follow it on my phone?**
-Yes. `./team.sh` asks every time it starts a session. Answer `y`, then open the
-Claude app, tap **Code**, and choose the session. Use the same Claude account on
-both. The first time, Claude Code may ask you to confirm.
+Yes. Type `/remote-control` in the lead, then open the Claude app, tap **Code**, and
+choose the session. Use the same Claude account on both. The first time, Claude Code
+may ask you to confirm.
 
 You see one session, the lead's. You can read its reports, answer its questions and
-allow actions, and you get a notification when it needs you. For the specialists,
-expect their status rather than every step.
+allow actions. For the specialists, expect their status rather than every step.
 
 The work still runs on your Mac. Keep it awake, online, and the Terminal window
 open.
 
-**I answered `n` and changed my mind.**
-Type `/remote-control` in the lead. For the other way round, type it again and
-choose to disconnect.
+**Do I have to remember that for every phase?**
+No. A new phase is a new session, so phone access starts again from off, but the
+lead reminds you in its first message. If you ignore it, the work simply goes on.
 
-**Do I have to choose for every phase?**
-Yes, on purpose. Each phase is a new session, and your answer covers only that one.
+**How do I get notifications when it needs me?**
+Type `/config` in the lead and turn on the two settings that start with "Push when".
+You do this once. They work while the session is on your phone.
 
 **I want every session on my phone, without being asked.**
-Do README step A6 once. `./team.sh` still asks, and `n` still turns it off for that
-session.
+Do README step A6 once. It turns on the notifications too.
+
+**What is `team.sh`?**
+An optional shortcut for starting the lead from Terminal. See the
+[README](../README.md#optional-shortcut-teamsh). You can ignore it.
 
 **It has been quiet for a long time.**
 Look at the list under the typing box. If an agent is running, open it to see what
@@ -134,8 +138,8 @@ Yes. Tell the lead. It says what the change costs and updates the plan. Between
 tasks is easier than during one.
 
 **Can I skip research, design or another step?**
-Yes, say so at the start: `./team.sh "docs/ideas/x.md. Skip research, I have
-done it."` Do not skip the reviewer.
+Yes, say so at the start: `/team-go docs/ideas/x.md. Skip research, I have done
+it.` Do not skip the reviewer.
 
 **The team says "don't build it", but I want to.**
 You are the owner. Say so, and it continues. Read the reasons first.
@@ -155,7 +159,7 @@ Agents stop when the session closes or the Mac sleeps. Finished and pushed work 
 safe. Come back with Part E, step E3.
 
 **It stopped in the middle of a task.**
-Type `./team.sh <short-name>` again. It compares the plan with
+Start the lead again and type `/team-go <short-name>`. It compares the plan with
 git and continues from the first unfinished task. At worst, one task is repeated.
 
 **I reached my usage limit.**
@@ -193,7 +197,7 @@ Only if your repo is public. Create projects with `--private`, as in step B1.
 **Does the team change anything when I use normal `claude`?**
 The files are there, so a normal session can also use these specialists. It will
 not follow the stages or stop for the four decisions unless you start it with
-`./team.sh`.
+`--agent lead`.
 
 **How do I remove the team from a project?**
 Delete the files listed in `.claude/agent-team.manifest`, the three
@@ -205,11 +209,10 @@ project documents in `docs/projects/` can stay.
 | What you see | What to do |
 |---|---|
 | `claude: command not found` | Open a new Terminal window. If it stays, repeat A1. |
-| `no such file or directory: ./team.sh` | You are in the wrong folder, or the team is not installed there. Go to your project's main folder, or do step B2. |
+| `--agent 'lead' not found` | You are in the wrong folder, or the team is not installed there. Check `ls .claude/agents`. |
+| `/team-go` runs, but nobody stops for my decisions | Claude Code was started as plain `claude`. Type `/exit`, then `claude --agent lead`. |
 | `permission denied: ./team.sh` | Type `bash team.sh` instead, with the same words after it |
-| Terminal shows `dquote>` or `quote>` | A quote is missing. Press Ctrl+C and put your words between double quotes. |
-| "There is no project called ..." | Check the spelling in the list it shows |
-| `/team-go` is unknown | You are not in the lead. Type `/exit`, then `./team.sh <short-name>`. |
+| `/team-go` is unknown | You are in the wrong folder, or the team is not installed there. If the folder is right, type `/exit` and start the lead again. |
 | "Not a git repo" from the installer | Do step B1 first |
 | A builder says the plan or files are missing | They are not on GitHub's main version. Merge the plan, or repeat B5. |
 | Agents cannot save files | Press Shift+Tab until "plan mode on" is gone |

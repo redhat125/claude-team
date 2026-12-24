@@ -1,5 +1,11 @@
 # Changes
 
+## 1.2.1 (2026-12-25)
+
+- The guides use "claude --agent lead" and the /team- commands as the main way
+  again. ./team.sh is an optional shortcut
+- The lead reminds you about /remote-control in the first message of every session
+
 ## 1.2.0 (2026-12-25)
 
 - New: ./team.sh in every project's main folder. It asks if you want the session

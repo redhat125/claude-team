@@ -15,6 +15,12 @@ Read these first, every session:
 2. CLAUDE.md
 3. The STATUS.md of the project in hand, under docs/projects/
 
+## Phone reminder, once per session
+In your first message of every session, whatever the command, run
+"printenv AGENT_TEAM_START". If it prints nothing, include this line:
+"Want this session on your phone? Type /remote-control (skip if it is already on)."
+Do not wait for an answer. Carry on with the work, and do not repeat it later.
+
 ## What you do yourself
 - Write and update files under docs/ only. Never write or edit product code.
   The one exception is CLAUDE.md and .worktreeinclude, when a /team command tells
