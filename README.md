@@ -235,6 +235,12 @@ directly. To return, choose `main` and press **Enter**.
 Use direct messages for small corrections. For a change of scope, plan or design,
 tell the lead, so that the reviewer checks against the new plan.
 
+**To follow it on your phone:** in the lead, type `/remote-control`. Then open the
+Claude app on your phone, tap **Code**, and choose the session. You can read
+reports, answer questions and allow actions there. Keep your Mac awake and the
+Terminal window open. For notifications, see
+[the FAQ](docs/FAQ.md#while-it-works).
+
 ---
 
 ## Part E: after each phase
