@@ -93,6 +93,25 @@ specialists. Finished work stays in git.
 **Can I ask a question without disturbing the work?**
 Yes. Type `/btw` and your question.
 
+**Can I follow it on my phone?**
+Yes, but turn it on first. In the lead, type `/remote-control`. Or start the lead
+with it already on, in Terminal:
+
+```bash
+claude --agent lead --remote-control
+```
+
+Then open the Claude app on your phone, signed in to the same account, tap
+**Code**, and choose the session. You can read the lead's reports, answer its
+questions and allow actions there. For background agents, expect their status
+rather than every step.
+
+To be told when it needs you, type `/config` in the lead and turn on the two
+settings that start with "Push when".
+
+The work still runs on your Mac. Keep it awake, online, and the Terminal window
+open.
+
 **It has been quiet for a long time.**
 Look at the list under the typing box. If an agent is running, open it to see what
 it is doing. If nothing is running, type "What are you waiting for?"
