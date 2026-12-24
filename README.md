@@ -95,7 +95,7 @@ install from.
 the lead and get notifications in the Claude app. Terminal:
 
 ```bash
-bash ~/claude-team/phone-setup.sh
+bash ~/claude-team/new-sessions-phone-setup.sh
 ```
 
 It applies to **every** Claude Code session you start in Terminal on this
@@ -337,7 +337,7 @@ To change the team itself, see [Improving this team](docs/IMPROVE-THE-TEAM.md).
 | `team/docs/team/templates/` | Forms for the brief, spec, plan, status and release |
 | `prompts/` | The prompt that turns a chat into an idea file |
 | `install.sh` | Installs and updates the team in a project |
-| `phone-setup.sh` | Turns phone access on or off, once per computer |
+| `new-sessions-phone-setup.sh` | Turns phone access on or off, once per computer |
 | `docs/` | The guides linked at the top |
 | `tests/test.sh` | Checks that the files fit together |
 | `.claude/skills/improve-team/` | The command for improving this repo |

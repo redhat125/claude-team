@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
 # Turns phone access and phone notifications on or off for Claude Code.
 #
-#   bash phone-setup.sh        turn on
-#   bash phone-setup.sh off    turn off
+#   bash new-sessions-phone-setup.sh        turn on
+#   bash new-sessions-phone-setup.sh off    turn off
 #
 # Run once per computer. It changes three lines in your personal Claude Code
 # settings and leaves everything else as it is. A backup is made first.
@@ -11,7 +11,7 @@ set -euo pipefail
 case "${1:-on}" in
   on)  value=true ;;
   off) value=false ;;
-  *)   echo "Usage: bash phone-setup.sh [on|off]"; exit 1 ;;
+  *)   echo "Usage: bash new-sessions-phone-setup.sh [on|off]"; exit 1 ;;
 esac
 if ! command -v python3 >/dev/null 2>&1; then
   echo "This needs python3, which was not found."
@@ -54,5 +54,5 @@ if [ "$value" = true ]; then
   echo
   echo "This applies to every Claude Code session you start in Terminal from now on."
   echo "On your phone: open the Claude app, tap Code, and choose the session."
-  echo "To turn it off again: bash phone-setup.sh off"
+  echo "To turn it off again: bash new-sessions-phone-setup.sh off"
 fi

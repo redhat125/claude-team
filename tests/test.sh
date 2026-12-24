@@ -89,18 +89,18 @@ pass "clear errors"
 export CLAUDE_CONFIG_DIR="$tmp/config"; mkdir "$CLAUDE_CONFIG_DIR"
 cfg="$CLAUDE_CONFIG_DIR/settings.json"
 echo '{"theme": "dark"}' > "$cfg"
-bash "$here/phone-setup.sh" > "$tmp/out"
+bash "$here/new-sessions-phone-setup.sh" > "$tmp/out"
 grep -q '"remoteControlAtStartup": true' "$cfg" && grep -q '"theme": "dark"' "$cfg" || fail "phone setup"
 bash "$here/install.sh" "$new" > "$tmp/out"
 if grep -q "Tip: to follow" "$tmp/out"; then fail "tip shown although phone access is on"; fi
-bash "$here/phone-setup.sh" > "$tmp/out"
+bash "$here/new-sessions-phone-setup.sh" > "$tmp/out"
 grep -q "Nothing to change" "$tmp/out" || fail "phone setup is not repeatable"
-bash "$here/phone-setup.sh" off > "$tmp/out"
+bash "$here/new-sessions-phone-setup.sh" off > "$tmp/out"
 grep -q '"remoteControlAtStartup": false' "$cfg" || fail "phone setup off"
 bash "$here/install.sh" "$new" > "$tmp/out"
 grep -q "Tip: to follow" "$tmp/out" || fail "no tip although phone access is off"
 echo '{broken' > "$cfg"
-if bash "$here/phone-setup.sh" > "$tmp/out" 2>&1; then fail "accepted a broken settings file"; fi
+if bash "$here/new-sessions-phone-setup.sh" > "$tmp/out" 2>&1; then fail "accepted a broken settings file"; fi
 [ "$(cat "$cfg")" = '{broken' ] || fail "a broken settings file was changed"
 unset CLAUDE_CONFIG_DIR
 pass "phone setup"

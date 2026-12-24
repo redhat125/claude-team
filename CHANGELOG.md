@@ -1,5 +1,10 @@
 # Changes
 
+## 1.1.1 (2026-12-25)
+
+- Renamed phone-setup.sh to new-sessions-phone-setup.sh, because it applies to
+  sessions you start after running it
+
 ## 1.1.0 (2026-12-25)
 
 - New: phone-setup.sh turns on phone access and notifications once per computer
