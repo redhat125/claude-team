@@ -1,0 +1,17 @@
+# Changes
+
+## 1.0.0 (2026-12-25)
+
+First version.
+
+- Nine agents: lead, researcher, product, designer, architect, builder,
+  reviewer, tester, security
+- Nine commands: /team-setup, /team-go, /team-idea, /team-plan, /team-build,
+  /team-fix, /team-status, /team-close, /team-release
+- Rules that limit fix rounds, stop drift and require proof
+- Installer that also updates a project and keeps your changes
+- /improve-team, to bring lessons from projects back here
+
+Tested: the installer, the file checks, and that Claude Code 2.1.358 accepts all
+agents and commands. Not yet tested: a full project from idea to release. Treat
+the first real run as the test, and record what goes wrong in FEEDBACK.md.

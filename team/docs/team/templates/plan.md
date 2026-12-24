@@ -1,0 +1,25 @@
+# Plan: <name>
+
+## Approach
+Five lines at most.
+
+## Decisions that are expensive to undo
+| Decision | Why | Option rejected |
+|---|---|---|
+
+## Phase 1: <what the owner can try at the end>
+
+### P1-T1: <task>
+- Requirements: R1
+- Files:
+- Depends on: none
+- Parallel: yes or no
+- Needs security review: yes or no
+- Checks:
+  1. <steps, then expected result> (AUTO or OWNER)
+
+## Phase 2: <what the owner can try at the end>
+
+## Risks
+| Risk | How we find out early | Fallback |
+|---|---|---|

@@ -1,0 +1,14 @@
+<!-- agent-team:start -->
+## Agent team
+- Team rules: docs/team/RULES.md. Project files: docs/projects/<slug>/.
+- Files are the memory. Read STATUS.md before starting and keep it true.
+- One task is one pull request. Nobody pushes to the main branch.
+
+### How to run this repo
+- Install:
+- Start:
+- Test:
+- Lint and build:
+
+### Team lessons (20 lines at most)
+<!-- agent-team:end -->
