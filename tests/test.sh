@@ -91,21 +91,41 @@ cfg="$CLAUDE_CONFIG_DIR/settings.json"
 echo '{"theme": "dark"}' > "$cfg"
 bash "$here/new-sessions-phone-setup.sh" > "$tmp/out"
 grep -q '"remoteControlAtStartup": true' "$cfg" && grep -q '"theme": "dark"' "$cfg" || fail "phone setup"
-bash "$here/install.sh" "$new" > "$tmp/out"
-if grep -q "Tip: to follow" "$tmp/out"; then fail "tip shown although phone access is on"; fi
 bash "$here/new-sessions-phone-setup.sh" > "$tmp/out"
 grep -q "Nothing to change" "$tmp/out" || fail "phone setup is not repeatable"
 bash "$here/new-sessions-phone-setup.sh" off > "$tmp/out"
 grep -q '"remoteControlAtStartup": false' "$cfg" || fail "phone setup off"
-bash "$here/install.sh" "$new" > "$tmp/out"
-grep -q "Tip: to follow" "$tmp/out" || fail "no tip although phone access is off"
 echo '{broken' > "$cfg"
 if bash "$here/new-sessions-phone-setup.sh" > "$tmp/out" 2>&1; then fail "accepted a broken settings file"; fi
 [ "$(cat "$cfg")" = '{broken' ] || fail "a broken settings file was changed"
 unset CLAUDE_CONFIG_DIR
 pass "phone setup"
 
-# 11. Claude Code's own validator, when it is installed
+# 11. team.sh starts the lead with the right options (uses a stand-in for claude)
+mkdir "$tmp/bin"
+printf '#!/bin/sh\nfor a in "$@"; do echo "[$a]"; done\necho "start=$AGENT_TEAM_START"\n' > "$tmp/bin/claude"
+chmod +x "$tmp/bin/claude"
+start() { (cd "$tmp" && PATH="$tmp/bin:$PATH" "$new/team.sh" "$@") > "$tmp/out" 2>&1; }
+mkdir -p "$new/docs/projects/book-lender"; echo x > "$new/docs/ideas/shop.md"
+echo y | start book-lender || fail "team.sh with a project"
+grep -qxF '[/team-go book-lender]' "$tmp/out" && grep -qxF '[--remote-control]' "$tmp/out" && grep -qxF '[book-lender]' "$tmp/out" && grep -q 'inputNeededNotifEnabled' "$tmp/out" && grep -qx 'start=1' "$tmp/out" || fail "phone yes"
+echo n | start book-lender || fail "team.sh, phone no"
+if grep -qF '[--remote-control]' "$tmp/out"; then fail "phone no still turned it on"; fi
+grep -q '"remoteControlAtStartup": false' "$tmp/out" || fail "phone no does not switch it off"
+start docs/ideas/shop.md < /dev/null || fail "team.sh without an answer"
+grep -qxF '[/team-go docs/ideas/shop.md]' "$tmp/out" || fail "idea file"
+echo n | start setup; grep -qxF '[/team-setup]' "$tmp/out" || fail "setup"
+echo n | start fix the "date is" wrong; grep -qxF '[/team-fix the date is wrong]' "$tmp/out" || fail "fix"
+echo n | start An app for books; grep -qxF '[/team-go An app for books]' "$tmp/out" || fail "idea in words"
+echo n | start fix "it doesn't save"; grep -qxF "[/team-fix it doesn't save]" "$tmp/out" || fail "apostrophe"
+echo n | start "docs/ideas/shop.md. Skip research."; grep -qxF "[/team-go docs/ideas/shop.md. Skip research.]" "$tmp/out" || fail "file with a request"
+if start bok-lender; then fail "accepted a misspelled project"; fi
+grep -q 'no project called bok-lender' "$tmp/out" && grep -qx '  book-lender' "$tmp/out" || fail "no help for a misspelled project"
+if start docs/ideas/nope.md; then fail "accepted a missing file"; fi
+start && grep -q 'docs/ideas/shop.md' "$tmp/out" || fail "team.sh with nothing after it"
+pass "team.sh"
+
+# 12. Claude Code's own validator, when it is installed
 if command -v claude >/dev/null 2>&1; then
   claude plugin validate "$new/.claude" > "$tmp/out" 2>&1 || { cat "$tmp/out"; fail "claude plugin validate"; }
   pass "Claude Code accepts the files"

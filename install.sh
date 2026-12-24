@@ -111,9 +111,4 @@ fi
 echo
 echo "Next:"
 echo "  cd \"$PWD\""
-echo "  claude --agent lead"
-echo "  then type: /team-setup"
-if ! grep -qs '"remoteControlAtStartup": *true' "${CLAUDE_CONFIG_DIR:-$HOME/.claude}/settings.json"; then
-  echo
-  echo "Tip: to follow the team on your phone, run this once: bash \"$here/new-sessions-phone-setup.sh\""
-fi
+echo "  ./team.sh setup"

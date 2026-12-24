@@ -11,19 +11,20 @@ Install it into any project, new or existing.
 | When | What you do |
 |---|---|
 | Once per computer | Part A: install the tools and download this repo |
-| Once per project | Part B: install the team, then type `/team-setup` |
-| Once per idea | Part C: save the idea as a file, then type `/team-go docs/ideas/book-lender.md` |
+| Once per project | Part B: install the team, then type `./team.sh setup` |
+| Once per idea | Part C: save the idea as a file, then type `./team.sh docs/ideas/book-lender.md` |
 | While it works | Part D: answer the lead's questions, usually with "yes" or a change |
-| After each phase | Part E: open a fresh session and type `/team-go book-lender` |
+| Every new phase | Part E: type `./team.sh book-lender` |
 
 `book-lender` is only an example name. Yours will be different.
 
 **Where do I type things?** There are only three places. Every step below says
 which one:
 
-- **Terminal**: the Terminal app on your Mac, before Claude Code is running.
-- **Lead**: inside Claude Code, after you ran `claude --agent lead`. All `/team-`
-  commands go here.
+- **Terminal**: the Terminal app on your Mac, before Claude Code is running. All
+  `./team.sh` commands go here, inside your project's folder.
+- **Lead**: inside Claude Code, after `./team.sh` has started it. Your answers and
+  all `/team-` commands go here.
 - **Chat**: the normal Claude app, where you discuss ideas.
 
 More detail, when you want it:
@@ -91,8 +92,10 @@ gh repo clone redhat125/claude-team ~/claude-team
 You never build a product inside this folder. It is the master copy that you
 install from.
 
-**A6. Turn on your phone (optional, once).** This lets you follow the work, answer
-the lead and get notifications in the Claude app. Terminal:
+**A6. Phone for every session (optional, most people skip this).** You do not need
+it for the team: `./team.sh` asks each time if you want that session on your phone.
+Use this only if you want **every** Claude Code session on your phone without being
+asked. Terminal:
 
 ```bash
 bash ~/claude-team/new-sessions-phone-setup.sh
@@ -141,12 +144,15 @@ You should see a list of added files, then "Done". It never overwrites your
 files. If you already have a `CLAUDE.md`, your text stays and a short section is
 added at the end.
 
-**B3. Start the lead.** Terminal:
+**B3. Start the setup.** Terminal:
 
 ```bash
 cd ~/dev/my-project
-claude --agent lead
+./team.sh setup
 ```
+
+It asks "Do you want this session on your phone?" Type `n` for now, or `y` if you
+like. Then the lead opens and starts the setup by itself.
 
 The first time, Claude Code asks if you trust this folder. Say yes, if it is your
 own project.
@@ -155,14 +161,9 @@ Look at the status bar under the typing box. "auto mode on" and "manual mode on"
 are both fine. If it says **"plan mode on"**, press **Shift+Tab** until it does
 not.
 
-**B4. Let it check the setup.** Lead:
-
-```text
-/team-setup
-```
-
-It checks your setup and fills in how to run your project in `CLAUDE.md`. Answer
-its questions. You do not need to write `CLAUDE.md` yourself.
+**B4. Answer its questions.** Lead. It checks your setup and fills in how to run your
+project in `CLAUDE.md`. You do not need to write `CLAUDE.md` yourself. If nothing
+starts by itself, type `/team-setup`.
 
 **B5. Save the setup to GitHub.** Open a second Terminal window and run:
 
@@ -178,7 +179,7 @@ git remote set-head origin --auto
 This step matters. The agents that build work from the version on GitHub, so
 they cannot see files you have not pushed.
 
-Go back to the lead and say "done".
+Go back to the lead and say "done". Then type `/exit` to leave it.
 
 ---
 
@@ -195,17 +196,19 @@ your own idea. Any text editor works. This is the only copying you will do.
 
 *No long chat?* Skip C1 and C2 and describe the idea in C3 instead.
 
-**C3. Start.** Lead:
+**C3. Start.** Terminal, inside your project's folder:
 
-```text
-/team-go docs/ideas/book-lender.md
+```bash
+./team.sh docs/ideas/book-lender.md
 ```
 
-or, without a file:
+or, without a file, with your words in double quotes:
 
-```text
-/team-go An app to remember who borrowed my books
+```bash
+./team.sh "An app to remember who borrowed my books"
 ```
+
+It asks if you want this session on your phone, then the lead starts working.
 
 The lead tells you the project's **short name**, such as `book-lender`. From now
 on you use the short name, not the file.
@@ -246,10 +249,11 @@ directly. To return, choose `main` and press **Enter**.
 Use direct messages for small corrections. For a change of scope, plan or design,
 tell the lead, so that the reviewer checks against the new plan.
 
-**To follow it on your phone:** open the Claude app, tap **Code**, and choose the
-session. You can read reports, answer questions and allow actions there. If you
-skipped step A6, first type `/remote-control` in the lead. Keep your Mac awake and
-the Terminal window open.
+**To follow it on your phone:** answer `y` when `./team.sh` asks. Then open the
+Claude app, tap **Code**, and choose the session. You can read reports, answer
+questions and allow actions there, and you get a notification when the lead needs
+you. Answered `n` and changed your mind? Type `/remote-control` in the lead. Keep
+your Mac awake and the Terminal window open.
 
 ---
 
@@ -261,26 +265,20 @@ or missing.
 **E2. Let it close the phase.** It writes down lessons and leftover small
 problems, and asks before it changes anything.
 
-**E3. Start fresh.** Lead:
+**E3. Start the next phase.** Lead:
 
 ```text
 /exit
 ```
 
-Terminal:
+Terminal, inside your project's folder:
 
 ```bash
-cd ~/dev/my-project
-claude --agent lead
+./team.sh book-lender
 ```
 
-Lead:
-
-```text
-/team-go book-lender
-```
-
-It reads the saved status and continues with the next phase. A fresh session
+It asks again if you want this session on your phone, so you choose fresh each
+time. Then it reads the saved status and continues with the next phase. A fresh session
 matters because a long one slowly forgets things. Nothing is lost, because
 everything is saved in files.
 
@@ -290,7 +288,18 @@ You do the same after a restart, a crash, or a week away.
 
 ## All commands
 
-You need the first two. The rest are for special cases. Type them in the lead.
+**In Terminal, inside your project's folder.** These are the ones you need:
+
+| Command | When |
+|---|---|
+| `./team.sh setup` | Once, after installing the team in a project |
+| `./team.sh docs/ideas/<file>.md` | To start a new idea |
+| `./team.sh <short name>` | To continue: every new phase, or after a break |
+| `./team.sh fix "what is wrong"` | A bug or small change |
+| `./team.sh` | You forgot what to type. Lists your projects and ideas. |
+
+**Inside the lead.** `./team.sh` types the right one for you. Use these only when
+the lead is already open:
 
 | Command | When |
 |---|---|
@@ -336,8 +345,9 @@ To change the team itself, see [Improving this team](docs/IMPROVE-THE-TEAM.md).
 | `team/docs/team/RULES.md` | The rules all agents follow |
 | `team/docs/team/templates/` | Forms for the brief, spec, plan, status and release |
 | `prompts/` | The prompt that turns a chat into an idea file |
+| `team/team.sh` | The start command, copied to each project's main folder |
 | `install.sh` | Installs and updates the team in a project |
-| `new-sessions-phone-setup.sh` | Turns phone access on or off, once per computer |
+| `new-sessions-phone-setup.sh` | Optional: phone access for every session on this computer |
 | `docs/` | The guides linked at the top |
 | `tests/test.sh` | Checks that the files fit together |
 | `.claude/skills/improve-team/` | The command for improving this repo |

@@ -19,5 +19,5 @@ Close out: $ARGUMENTS
 6. List leftover worktrees and merged branches. Ask before removing any. Never
    remove one with unmerged work.
 7. Show the owner all of this and wait for a yes before changing CLAUDE.md.
-8. Commit in a docs pull request. Then tell the owner to close this session and
-   start a fresh one for the next phase.
+8. Commit in a docs pull request. Then tell the owner how to start the
+   next phase: type /exit, then in Terminal type ./team.sh <slug>

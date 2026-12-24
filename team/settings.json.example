@@ -2,6 +2,7 @@
   "permissions": {
     "allow": [
       "Bash(git status *)",
+      "Bash(printenv AGENT_TEAM_START)",
       "Bash(git diff *)",
       "Bash(git log *)",
       "Bash(git fetch *)",

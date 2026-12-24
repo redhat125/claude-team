@@ -1,5 +1,13 @@
 # Changes
 
+## 1.2.0 (2026-12-25)
+
+- New: ./team.sh in every project's main folder. It asks if you want the session
+  on your phone, then starts the lead with the right command
+- The phone choice covers one session only, and is asked again for every phase
+- The lead gives the exact ./team.sh line at the end of each phase
+- The installer no longer suggests phone access for all sessions
+
 ## 1.1.1 (2026-12-25)
 
 - Renamed phone-setup.sh to new-sessions-phone-setup.sh, because it applies to

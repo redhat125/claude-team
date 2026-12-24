@@ -57,6 +57,7 @@ down.
 
 | File | What it is | Do you edit it? |
 |---|---|---|
+| `team.sh` | The command that starts the lead | No |
 | `CLAUDE.md` | Notes every agent reads first: how to run the project, lessons | `/team-setup` fills it in. Correct it if it is wrong. |
 | `.claude/agents/*.md` | The agents | Better to improve them in claude-team |
 | `.claude/skills/team-*/` | The commands | Same |
