@@ -12,7 +12,8 @@ Before starting:
 - Read STATUS.md. Skip tasks already merged. Continue unfinished ones.
 - List the phase's tasks and their order to the owner in a few lines, then go.
 
-For each task, in dependency order (at most 2 parallel tasks at once):
+For each task, in dependency order. Never run more builders at once than CLAUDE.md
+allows (1 if it does not say):
 1. BUILD: send a builder the task, its checks and the exact files to read.
    Branch name: <slug>/<task id>.
 2. REVIEW: send a NEW reviewer the pull request. If the task touches login,
@@ -22,7 +23,8 @@ For each task, in dependency order (at most 2 parallel tasks at once):
 4. If there are blockers, send only the blockers to the SAME builder, then
    review and test the fix. Maximum 2 fix rounds. After that, stop and give the
    owner your recommendation.
-5. Add tech debt to docs/TECH_DEBT.md in one line each. No fix round for it.
+5. Add tech debt to the file named in CLAUDE.md, in its own format. No fix round
+   for it.
 6. GATE 3. Give the 4-line report and the pull request link. Ask the owner to
    merge it. If other tasks do not depend on it, carry on with them.
 7. After the merge, pull main and update STATUS.md.
@@ -30,5 +32,5 @@ For each task, in dependency order (at most 2 parallel tasks at once):
 At the end of the phase, send the tester to check the whole phase on main. If
 "How to run this repo" in CLAUDE.md is still blank or wrong, propose the correct
 commands. Give the owner numbered steps to try the phase, starting from opening
-the app, and list every NEEDS OWNER check. Commit STATUS.md and TECH_DEBT.md in a docs pull
-request. Do not start the next phase until the owner says so.
+the app, and list every NEEDS OWNER check. Commit STATUS.md and the tech debt
+file in a docs pull request. Do not start the next phase until the owner says so.

@@ -77,7 +77,18 @@ bash "$here/install.sh" "$old" > "$tmp/out"
 [ "$(cat "$old/.claude/settings.json")" = "{}" ] || fail "settings.json was changed"
 head -1 "$old/CLAUDE.md" | grep -qx '# Mine' || fail "CLAUDE.md was changed"
 head -1 "$old/.gitignore" | grep -qx 'node_modules' || fail ".gitignore was damaged"
+grep -qx -- '- Tech debt file: docs/TECH_DEBT.md' "$old/CLAUDE.md" && [ -f "$old/docs/TECH_DEBT.md" ] || fail "default tech debt file"
 pass "existing project files are kept"
+
+# 8b. A project's own TECH_DEBT.md is used, and no second one appears
+own="$tmp/own"; mkdir "$own"; git -C "$own" init -q; echo '# My debts' > "$own/TECH_DEBT.md"
+bash "$here/install.sh" "$own" > "$tmp/out"; bash "$here/install.sh" "$own" > "$tmp/out"
+grep -qx -- '- Tech debt file: TECH_DEBT.md' "$own/CLAUDE.md" || fail "CLAUDE.md does not name the project's tech debt file"
+[ ! -e "$own/docs/TECH_DEBT.md" ] || fail "a second tech debt file was created"
+[ "$(cat "$own/TECH_DEBT.md")" = "# My debts" ] || fail "the project's tech debt file was changed"
+if grep -rn "docs/TECH_DEBT.md" "$own/.claude/agents" "$own/.claude/skills" "$own/docs/team"; then fail "a team file names a fixed tech debt file"; fi
+python3 -m json.tool "$own/.claude/settings.json" > /dev/null || fail "settings.json is not valid"
+pass "the project's own tech debt file"
 
 # 9. Clear errors
 mkdir "$tmp/plain"

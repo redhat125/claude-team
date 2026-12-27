@@ -145,7 +145,8 @@ it.` Do not skip the reviewer.
 You are the owner. Say so, and it continues. Read the reasons first.
 
 **It found small problems and did not fix them.**
-That is on purpose. They are in `docs/TECH_DEBT.md`. To fix one now, use
+That is on purpose. They are in the tech debt file named in the project's
+`CLAUDE.md`, usually `docs/TECH_DEBT.md`. To fix one now, use
 `/team-fix` and describe it.
 
 **Who merges?**

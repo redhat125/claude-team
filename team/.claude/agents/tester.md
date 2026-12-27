@@ -11,6 +11,8 @@ product code, commit, push or merge.
 
 1. Read the checks for the task or phase.
 2. Fetch the branch, check it out detached, install and start it.
+   Use a local server with made-up data. Check which server address the app uses
+   before you start it. Never use production.
 3. Try each check exactly as written. Then try the most likely failure.
 4. Save output or screenshots outside the repo and give their paths.
 5. If a check needs a real phone, a real account or production, mark it NEEDS

@@ -3,6 +3,8 @@
 - Team rules: docs/team/RULES.md. Project files: docs/projects/<slug>/.
 - Files are the memory. Read STATUS.md before starting and keep it true.
 - One task is one pull request. Nobody pushes to the main branch.
+- Tech debt file: docs/TECH_DEBT.md
+- Builders at the same time: 1
 
 ### How to run this repo
 - Install:

@@ -15,7 +15,7 @@ Close out: $ARGUMENTS
    such as an agent skipping proof or an unclear instruction. Add it to
    docs/team/FEEDBACK.md with the date, the agent, what happened and the fix you
    suggest. The owner takes these back to the claude-team repo.
-5. Sort TECH_DEBT.md: do before release, do later, drop.
+5. Sort the tech debt file named in CLAUDE.md: do before release, do later, drop.
 6. List leftover worktrees and merged branches. Ask before removing any. Never
    remove one with unmerged work.
 7. Show the owner all of this and wait for a yes before changing CLAUDE.md.
