@@ -17,6 +17,8 @@ Rules for tasks:
 - Each task lists its files, its checks and what it depends on.
 - Tasks marked "parallel" must not touch the same files.
 - Each phase ends with something the owner can try.
+- If screens or reports need data to be checked, make an early task that fills a
+  local database with made-up data. It must refuse any other database.
 - Put the riskiest unknown in phase 1.
 - Name every decision that is expensive to undo, with the option you rejected.
 

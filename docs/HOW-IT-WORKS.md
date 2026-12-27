@@ -58,12 +58,12 @@ down.
 | File | What it is | Do you edit it? |
 |---|---|---|
 | `team.sh` | Optional shortcut that starts the lead | No |
-| `CLAUDE.md` | Notes every agent reads first: how to run the project, lessons | `/team-setup` fills it in. Correct it if it is wrong. |
+| `CLAUDE.md` | Notes every agent reads first: how to run the project, lessons | `/team-setup` fills it in. Correct it if it is wrong. You can also change how many builders work at the same time (1 to start with). |
 | `.claude/agents/*.md` | The agents | Better to improve them in claude-team |
 | `.claude/skills/team-*/` | The commands | Same |
 | `.claude/settings.json` | What agents may do without asking, and must never do | Only if you want to change permissions |
 | `docs/team/RULES.md` | The team rules | Same as the agents |
-| `docs/TECH_DEBT.md` | Small problems to fix later | You can add lines |
+| `docs/TECH_DEBT.md` | Small problems to fix later. If your project already has a `TECH_DEBT.md` in its main folder, that one is used instead. | You can add lines |
 | `docs/team/FEEDBACK.md` | Problems with the team itself | You can add lines |
 
 ### Made by you
@@ -105,7 +105,7 @@ These are in [`RULES.md`](../team/docs/team/RULES.md).
 
 **No loops.** Only a **blocker** gets fixed right away. A blocker loses data or
 money, leaks data, crashes, stops a main task, breaks something that worked, or
-fails a written check. Everything else goes to `TECH_DEBT.md`. After two rounds of
+fails a written check. Everything else goes to the tech debt file. After two rounds of
 fixes, you decide.
 
 **No drift.** Every task must point to a line in the approved plan.
@@ -117,6 +117,7 @@ fixes, you decide.
 | Protection | How strong |
 |---|---|
 | Merging a pull request shows you a question first | Enforced by `settings.json` |
+| Commands that look like a release, a deploy or a server login ask you first | Enforced for common commands. `/team-setup` adds the ones your project has. |
 | Common ways to push to main, and force pushes, are blocked | Enforced for those commands |
 | Agents cannot open `.env` with the file reader | Enforced for the reader only |
 | Specialists cannot start other agents | Enforced |

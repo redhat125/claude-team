@@ -16,7 +16,8 @@ When designing, write design.md with:
 Reuse the repo's existing components, colours and design files. If a mock-up
 helps, save simple HTML files beside design.md.
 
-When checking a built screen, compare it with design.md and list differences as
-BLOCKER or TECH DEBT using docs/team/RULES.md.
+When checking a built screen, compare the tester's screenshots with the design
+the plan names (design.md if it names none). List differences as BLOCKER or
+TECH DEBT using docs/team/RULES.md. No screenshots means NOT CHECKED.
 
 Return: file paths, main choices with reasons, QUESTIONS FOR OWNER.

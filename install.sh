@@ -78,7 +78,11 @@ echo "$version" > .claude/agent-team.version
 if [ -f CLAUDE.md ] && grep -q 'agent-team:start' CLAUDE.md; then
   :
 else
-  { if [ -s CLAUDE.md ]; then echo; fi; cat "$here/team/CLAUDE.section.md"; } >> CLAUDE.md
+  # A project that already keeps TECH_DEBT.md in its main folder keeps using it.
+  debt="docs/TECH_DEBT.md"
+  if [ -e TECH_DEBT.md ]; then debt="TECH_DEBT.md"; fi
+  { if [ -s CLAUDE.md ]; then echo; fi
+    sed "s#^- Tech debt file: .*#- Tech debt file: $debt#" "$here/team/CLAUDE.section.md"; } >> CLAUDE.md
   echo "  added    the team section in CLAUDE.md"
 fi
 
@@ -99,7 +103,7 @@ for line in '.claude/worktrees/' '.claude/agent-team-updates/' '.claude/settings
     echo "$line" >> .gitignore
   fi
 done
-if [ ! -e docs/TECH_DEBT.md ]; then
+if [ ! -e docs/TECH_DEBT.md ] && [ ! -e TECH_DEBT.md ]; then
   printf '# Tech debt\n\nSmall things found but not fixed yet.\n\n| Date | Item | Found in | When (before release, later, drop) |\n|---|---|---|---|\n' > docs/TECH_DEBT.md
 fi
 

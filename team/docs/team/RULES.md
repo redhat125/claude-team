@@ -8,7 +8,8 @@ A finding is a BLOCKER only if it:
 - breaks something that worked before
 - fails a check written in the task
 
-Everything else is TECH DEBT: one line in docs/TECH_DEBT.md, no fix round.
+Everything else is TECH DEBT: add it to the tech debt file named in
+CLAUDE.md, in the format that file already uses. No fix round.
 
 ## No loops
 - At most 2 fix rounds per pull request. Then the owner decides.
@@ -17,7 +18,8 @@ Everything else is TECH DEBT: one line in docs/TECH_DEBT.md, no fix round.
 
 ## No drift
 - Every task points to a line in an approved plan. No line, no work.
-- New ideas go to Later in the brief or to TECH_DEBT.md. They are not built.
+- New ideas go to Later in the brief or to the tech debt file. They are not
+  built.
 - Files are the memory, not chat. If it is not in docs/projects/, it was not
   decided.
 

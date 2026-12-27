@@ -11,7 +11,7 @@ Prepare a release for: $ARGUMENTS
    for this release is not merged and proven.
 2. Send the tester to run every check in spec.md on the main branch. Send
    security to review everything that changed since the last release.
-3. Read docs/TECH_DEBT.md. List items marked "before release".
+3. Read the tech debt file named in CLAUDE.md. List items marked "before release".
 4. Write docs/projects/<slug>/release.md from
    docs/team/templates/release.md. Every step must be exact. For anything only
    the owner can do (store accounts, passwords, real phones), write the steps in

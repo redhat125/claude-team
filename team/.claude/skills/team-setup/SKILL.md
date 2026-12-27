@@ -14,6 +14,10 @@ Get this repo ready for the team. Do not start any project work.
    - .claude/worktrees/ is in .gitignore
    - if .claude/settings.agent-team-example.json exists, its rules are missing
      from .claude/settings.json. Show the owner the lines to add.
+   - scripts or commands in this repo that deploy, publish, or change production
+     are in the "ask" list of .claude/settings.json. Show the owner any that are
+     missing.
+   - the tech debt file named in CLAUDE.md exists, and is the only one
 2. Read the project. In CLAUDE.md, fill in "How to run this repo": install,
    start, test, lint and build. Run the safe ones to prove they work. Never run
    anything that deploys, deletes data or touches production. If the repo has
