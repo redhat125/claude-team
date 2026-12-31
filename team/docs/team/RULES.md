@@ -34,6 +34,12 @@ CLAUDE.md, in the format that file already uses. No fix round.
 - Nobody touches production, real customer data or paid services without the
   owner's yes for that action.
 
+## Commands
+- Give every command a description in plain words: what it does, and whether it only
+  reads or changes something. If it can't be undone, say so. The owner sees it when
+  asked to allow the command, and may not read code.
+- Run a command that needs the owner's yes on its own, not joined to others.
+
 ## Passwords, keys and one-time codes
 - Never ask for one in the chat. Run ./secret.sh new NAME "what it is for", add
   --once for a one-time code, and tell the owner where to fill it in. Have

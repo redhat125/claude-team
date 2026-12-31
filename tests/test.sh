@@ -53,6 +53,37 @@ grep -oE '^\| M[0-9]+' "$here/tests/situations/marking.md" | tr -d '| ' | sort >
 cmp -s "$tmp/moments" "$tmp/marks" || fail "moments.md and marking.md do not list the same situations"
 pass "lead, advisor and situations"
 
+# 4c. Agents that can run commands explain them to the owner
+for f in "$here"/team/.claude/agents/*.md; do
+  if grep -q '^tools:' "$f" && ! grep '^tools:' "$f" | grep -qw Bash; then continue; fi
+  grep -q '^\(- \)\{0,1\}Give every command a description in plain words' "$f" || fail "$(basename "$f") does not explain its commands"
+done
+grep -q '^- Give every command a description' "$here/team/docs/team/RULES.md" || fail "RULES.md does not mention command descriptions"
+pass "commands are explained"
+
+# 4d. Running a deploy or publish script asks first. Reading it does not.
+# A star in a rule matches any text. A star at the end after a space may also match nothing.
+asks() {
+  local rule
+  while IFS= read -r rule; do
+    # shellcheck disable=SC2254
+    case "$1" in $rule) return 0 ;; esac
+    case "$rule" in *' *') [ "$1" = "${rule% \*}" ] && return 0 ;; esac
+  done < "$tmp/rules"
+  return 1
+}
+sed -n '/"ask"/,/\]/p' "$here/team/settings.json.example" | sed -n 's/^ *"Bash(\(.*\))",\{0,1\}$/\1/p' > "$tmp/rules"
+for s in deploy.sh publish.sh; do
+  for c in "bash $s" "bash infra/$s v1.2" "sh ./infra/$s" "./$s" "./infra/server/$s --now" "infra/$s" "scripts/$s" "/Users/me/app/$s" "~/app/$s" "bash -x infra/$s" "sudo ./$s" "env A=1 bash $s" "source $s"; do
+    asks "$c" || fail "would run without asking: $c"
+  done
+  for c in "cat infra/$s" "grep -n main infra/$s" "git diff main -- infra/$s" "sed -n 1,40p infra/$s" "ls -l infra/$s" "git log --oneline infra/$s" "shellcheck infra/$s"; do
+    if asks "$c"; then fail "asks for nothing: $c"; fi
+  done
+done
+for c in "gh pr merge 12 --squash" "git tag v1" "make deploy" "npm publish" "./secret.sh run key -- true"; do asks "$c" || fail "would run without asking: $c"; done
+pass "deploy questions"
+
 # 5. Install into an empty repo
 new="$tmp/new project"; mkdir "$new"; git -C "$new" init -q
 bash "$here/install.sh" "$new" > "$tmp/out"

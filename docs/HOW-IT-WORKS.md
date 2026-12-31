@@ -131,7 +131,7 @@ fixes, you decide.
 | Protection | How strong |
 |---|---|
 | Merging a pull request shows you a question first | Enforced by `settings.json` |
-| Commands that look like a release, a deploy or a server login ask you first | Enforced for common commands. `/team-setup` adds the ones your project has. |
+| Commands that look like a release, a deploy or a server login ask you first | Enforced for common ways to run them, not when an agent only reads the script. `/team-setup` adds the ones your project has. |
 | Common ways to push to main, and force pushes, are blocked | Enforced for those commands |
 | Agents cannot open `.env` or `secrets/` with the file reader | Enforced for the reader and simple commands such as `cat`. A program can still open them. |
 | Using a password or key shows you the command first | Enforced by `settings.json`, when it is used through `secret.sh` |

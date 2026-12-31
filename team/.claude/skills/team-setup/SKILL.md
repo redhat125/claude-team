@@ -16,7 +16,12 @@ Get this repo ready for the team. Do not start any project work.
      from .claude/settings.json. Show the owner the lines to add.
    - scripts or commands in this repo that deploy, publish, or change production
      are in the "ask" list of .claude/settings.json. Show the owner any that are
-     missing.
+     missing. Match running the script, not every mention of it, or the owner is
+     also asked when someone only reads it. For infra/deploy.sh write
+     "Bash(infra/deploy.sh*)", "Bash(./infra/deploy.sh*)",
+     "Bash(bash *infra/deploy.sh*)" and "Bash(sh *infra/deploy.sh*)". Suggest
+     replacing rules that start with a star, such as "Bash(*infra/deploy.sh*)".
+     Add the new rules before removing the old one.
    - the tech debt file named in CLAUDE.md exists, and is the only one
 2. Read the project. In CLAUDE.md, fill in "How to run this repo": install,
    start, test, lint and build. Run the safe ones to prove they work. Never run
