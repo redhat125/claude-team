@@ -1,0 +1,177 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1310 1382" width="1310" height="1382" role="img">
+<title>Map of the agent team</title><desc>You talk to the lead. Five branches: commands to start or go on, single steps, things you can say, the nine specialists, and the four decisions that wait for you.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#5E5E5E" stroke-width="1.6"/></marker></defs>
+<rect width="1310" height="1382" rx="16" fill="#FFFFFF"/>
+<text x="40" y="55.8" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" fill="#2C2C2C" font-weight="600" text-anchor="start">The agent team on one page</text>
+<text x="40" y="86.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#5E5E5E" font-weight="400" text-anchor="start">Find what you want, then type the words in the middle. name = your project, x.md = your idea file.</text>
+<rect x="40" y="669" width="160" height="124" rx="8" fill="#F1F1F0" stroke="#5E5E5E"/>
+<text x="120" y="704.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" fill="#2C2C2C" font-weight="600" text-anchor="middle">You</text>
+<text x="120" y="730.6" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#2C2C2C" font-weight="400" text-anchor="middle">talk to the lead</text>
+<text x="120" y="757.5" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#5E5E5E" font-weight="400" text-anchor="middle">Start it with</text>
+<text x="120" y="777.2" font-family="ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#2C2C2C" font-weight="400" text-anchor="middle">claude --agent lead</text>
+<path d="M200 731 C 240 731, 226 215, 262 215" fill="none" stroke="#534AB7" stroke-width="2.5"/>
+<rect x="262" y="181" width="210" height="68" rx="8" fill="#EEEDFE" stroke="#534AB7"/>
+<text x="367" y="210.3" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" fill="#3C3489" font-weight="600" text-anchor="middle">Start or go on</text>
+<text x="367" y="233.6" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#534AB7" font-weight="400" text-anchor="middle">Type this</text>
+<path d="M472 215 C 494 215, 484 139, 506 139" fill="none" stroke="#534AB7" stroke-width="1.2"/>
+<text x="514" y="144.6" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#2C2C2C" font-weight="400" text-anchor="start">Prepare a project, once</text>
+<rect x="702" y="124" width="226" height="30" rx="8" fill="#EEEDFE" stroke="#534AB7"/>
+<text x="815" y="143.7" font-family="ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13.5" fill="#3C3489" font-weight="600" text-anchor="middle">/team-setup</text>
+<text x="942" y="144.2" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#444444" font-weight="400" text-anchor="start">Lead checks it and fills in CLAUDE.md</text>
+<path d="M472 215 C 494 215, 484 177, 506 177" fill="none" stroke="#534AB7" stroke-width="1.2"/>
+<text x="514" y="182.6" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#2C2C2C" font-weight="400" text-anchor="start">Start a new idea</text>
+<rect x="702" y="162" width="226" height="30" rx="8" fill="#EEEDFE" stroke="#534AB7"/>
+<text x="815" y="181.7" font-family="ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13.5" fill="#3C3489" font-weight="600" text-anchor="middle">/team-go docs/ideas/x.md</text>
+<text x="942" y="182.2" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#444444" font-weight="400" text-anchor="start">Runs all steps, stops for your yes</text>
+<path d="M472 215 C 494 215, 484 215, 506 215" fill="none" stroke="#534AB7" stroke-width="1.2"/>
+<text x="514" y="220.6" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#2C2C2C" font-weight="400" text-anchor="start">Go on, or next phase</text>
+<rect x="702" y="200" width="226" height="30" rx="8" fill="#EEEDFE" stroke="#534AB7"/>
+<text x="815" y="219.7" font-family="ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13.5" fill="#3C3489" font-weight="600" text-anchor="middle">/team-go name</text>
+<text x="942" y="220.2" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#444444" font-weight="400" text-anchor="start">Finds where it stopped and goes on</text>
+<path d="M472 215 C 494 215, 484 253, 506 253" fill="none" stroke="#534AB7" stroke-width="1.2"/>
+<text x="514" y="258.6" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#2C2C2C" font-weight="400" text-anchor="start">Fix something small</text>
+<rect x="702" y="238" width="226" height="30" rx="8" fill="#EEEDFE" stroke="#534AB7"/>
+<text x="815" y="257.7" font-family="ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13.5" fill="#3C3489" font-weight="600" text-anchor="middle">/team-fix what is wrong</text>
+<text x="942" y="258.2" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#444444" font-weight="400" text-anchor="start">Builder and reviewer only, no plan</text>
+<path d="M472 215 C 494 215, 484 291, 506 291" fill="none" stroke="#534AB7" stroke-width="1.2"/>
+<text x="514" y="296.6" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#2C2C2C" font-weight="400" text-anchor="start">Where are we really?</text>
+<rect x="702" y="276" width="226" height="30" rx="8" fill="#EEEDFE" stroke="#534AB7"/>
+<text x="815" y="295.7" font-family="ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13.5" fill="#3C3489" font-weight="600" text-anchor="middle">/team-status name</text>
+<text x="942" y="296.2" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#444444" font-weight="400" text-anchor="start">Compares the notes with git</text>
+<path d="M200 731 C 240 731, 226 435, 262 435" fill="none" stroke="#0F6E56" stroke-width="2.5"/>
+<rect x="262" y="401" width="210" height="68" rx="8" fill="#E1F5EE" stroke="#0F6E56"/>
+<text x="367" y="430.3" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" fill="#085041" font-weight="600" text-anchor="middle">Run one step only</text>
+<text x="367" y="453.6" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#0F6E56" font-weight="400" text-anchor="middle">/team-go does these for you</text>
+<path d="M472 435 C 494 435, 484 359, 506 359" fill="none" stroke="#0F6E56" stroke-width="1.2"/>
+<text x="514" y="364.6" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#2C2C2C" font-weight="400" text-anchor="start">Is the idea good?</text>
+<rect x="702" y="344" width="226" height="30" rx="8" fill="#E1F5EE" stroke="#0F6E56"/>
+<text x="815" y="363.7" font-family="ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13.5" fill="#085041" font-weight="600" text-anchor="middle">/team-idea x.md</text>
+<text x="942" y="364.2" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#444444" font-weight="400" text-anchor="start">researcher, product</text>
+<path d="M472 435 C 494 435, 484 397, 506 397" fill="none" stroke="#0F6E56" stroke-width="1.2"/>
+<text x="514" y="402.6" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#2C2C2C" font-weight="400" text-anchor="start">Make the plan</text>
+<rect x="702" y="382" width="226" height="30" rx="8" fill="#E1F5EE" stroke="#0F6E56"/>
+<text x="815" y="401.7" font-family="ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13.5" fill="#085041" font-weight="600" text-anchor="middle">/team-plan name</text>
+<text x="942" y="402.2" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#444444" font-weight="400" text-anchor="start">product, designer, architect, reviewer, advisor</text>
+<path d="M472 435 C 494 435, 484 435, 506 435" fill="none" stroke="#0F6E56" stroke-width="1.2"/>
+<text x="514" y="440.6" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#2C2C2C" font-weight="400" text-anchor="start">Build a phase</text>
+<rect x="702" y="420" width="226" height="30" rx="8" fill="#E1F5EE" stroke="#0F6E56"/>
+<text x="815" y="439.7" font-family="ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13.5" fill="#085041" font-weight="600" text-anchor="middle">/team-build name phase 1</text>
+<text x="942" y="440.2" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#444444" font-weight="400" text-anchor="start">builder, reviewer, tester</text>
+<path d="M472 435 C 494 435, 484 473, 506 473" fill="none" stroke="#0F6E56" stroke-width="1.2"/>
+<text x="514" y="478.6" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#2C2C2C" font-weight="400" text-anchor="start">Give it to users</text>
+<rect x="702" y="458" width="226" height="30" rx="8" fill="#E1F5EE" stroke="#0F6E56"/>
+<text x="815" y="477.7" font-family="ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13.5" fill="#085041" font-weight="600" text-anchor="middle">/team-release name</text>
+<text x="942" y="478.2" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#444444" font-weight="400" text-anchor="start">tester, security</text>
+<path d="M472 435 C 494 435, 484 511, 506 511" fill="none" stroke="#0F6E56" stroke-width="1.2"/>
+<text x="514" y="516.6" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#2C2C2C" font-weight="400" text-anchor="start">Finish a phase</text>
+<rect x="702" y="496" width="226" height="30" rx="8" fill="#E1F5EE" stroke="#0F6E56"/>
+<text x="815" y="515.7" font-family="ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13.5" fill="#085041" font-weight="600" text-anchor="middle">/team-close name</text>
+<text x="942" y="516.2" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#444444" font-weight="400" text-anchor="start">Lead: lessons, clean up</text>
+<path d="M200 731 C 240 731, 226 674, 262 674" fill="none" stroke="#185FA5" stroke-width="2.5"/>
+<rect x="262" y="640" width="210" height="68" rx="8" fill="#E6F1FB" stroke="#185FA5"/>
+<text x="367" y="669.3" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" fill="#0C447C" font-weight="600" text-anchor="middle">Just say it</text>
+<text x="367" y="692.5" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#185FA5" font-weight="400" text-anchor="middle">Any time, in your own words</text>
+<path d="M472 674 C 494 674, 484 579, 506 579" fill="none" stroke="#185FA5" stroke-width="1.2"/>
+<text x="514" y="584.6" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#2C2C2C" font-weight="400" text-anchor="start">You can&#x27;t decide</text>
+<rect x="702" y="564" width="226" height="30" rx="8" fill="#E6F1FB" stroke="#185FA5"/>
+<text x="815" y="584.2" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#0C447C" font-weight="600" text-anchor="middle">Ask the advisor</text>
+<text x="942" y="584.2" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#444444" font-weight="400" text-anchor="start">A second opinion. It is not a yes</text>
+<path d="M472 674 C 494 674, 484 617, 506 617" fill="none" stroke="#185FA5" stroke-width="1.2"/>
+<text x="514" y="622.6" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#2C2C2C" font-weight="400" text-anchor="start">You want it to stop</text>
+<rect x="702" y="602" width="226" height="30" rx="8" fill="#E6F1FB" stroke="#185FA5"/>
+<text x="815" y="622.2" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#0C447C" font-weight="600" text-anchor="middle">Wait</text>
+<text x="942" y="622.2" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#444444" font-weight="400" text-anchor="start">Stops and keeps the work</text>
+<path d="M472 674 C 494 674, 484 655, 506 655" fill="none" stroke="#185FA5" stroke-width="1.2"/>
+<text x="514" y="660.6" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#2C2C2C" font-weight="400" text-anchor="start">What waits for you?</text>
+<rect x="702" y="640" width="226" height="30" rx="8" fill="#E6F1FB" stroke="#185FA5"/>
+<text x="815" y="660.2" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#0C447C" font-weight="600" text-anchor="middle">What do I need to do?</text>
+<text x="942" y="660.2" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#444444" font-weight="400" text-anchor="start">A short list, in order</text>
+<path d="M472 674 C 494 674, 484 693, 506 693" fill="none" stroke="#185FA5" stroke-width="1.2"/>
+<text x="514" y="698.6" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#2C2C2C" font-weight="400" text-anchor="start">A new thought</text>
+<rect x="702" y="678" width="226" height="30" rx="8" fill="#E6F1FB" stroke="#185FA5"/>
+<text x="815" y="698.2" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#0C447C" font-weight="600" text-anchor="middle">What if ...</text>
+<text x="942" y="698.2" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#444444" font-weight="400" text-anchor="start">Gives a view and saves it</text>
+<path d="M472 674 C 494 674, 484 731, 506 731" fill="none" stroke="#185FA5" stroke-width="1.2"/>
+<text x="514" y="736.6" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#2C2C2C" font-weight="400" text-anchor="start">You are leaving</text>
+<rect x="702" y="716" width="226" height="30" rx="8" fill="#E6F1FB" stroke="#185FA5"/>
+<text x="815" y="736.2" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#0C447C" font-weight="600" text-anchor="middle">Going to bed, carry on</text>
+<text x="942" y="736.2" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#444444" font-weight="400" text-anchor="start">Works on, never merges alone</text>
+<path d="M472 674 C 494 674, 484 769, 506 769" fill="none" stroke="#185FA5" stroke-width="1.2"/>
+<text x="514" y="774.6" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#2C2C2C" font-weight="400" text-anchor="start">Not happy with it?</text>
+<rect x="702" y="754" width="226" height="30" rx="8" fill="#E6F1FB" stroke="#185FA5"/>
+<text x="815" y="774.2" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#0C447C" font-weight="600" text-anchor="middle">Add this to FEEDBACK.md</text>
+<text x="942" y="774.2" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#444444" font-weight="400" text-anchor="start">Helps to improve the kit</text>
+<path d="M200 731 C 240 731, 226 989, 262 989" fill="none" stroke="#993C1D" stroke-width="2.5"/>
+<rect x="262" y="955" width="210" height="68" rx="8" fill="#FAECE7" stroke="#993C1D"/>
+<text x="367" y="984.3" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" fill="#712B13" font-weight="600" text-anchor="middle">Who works for you</text>
+<text x="367" y="1007.5" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#993C1D" font-weight="400" text-anchor="middle">The lead calls them, not you</text>
+<path d="M472 989 C 494 989, 484 837, 506 837" fill="none" stroke="#993C1D" stroke-width="1.2"/>
+<text x="514" y="842.6" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#2C2C2C" font-weight="400" text-anchor="start">Is it worth building?</text>
+<rect x="702" y="822" width="226" height="30" rx="8" fill="#FAECE7" stroke="#993C1D"/>
+<text x="815" y="842.2" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#712B13" font-weight="600" text-anchor="middle">researcher</text>
+<text x="942" y="842.2" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#444444" font-weight="400" text-anchor="start">Competitors, prices, demand</text>
+<path d="M472 989 C 494 989, 484 875, 506 875" fill="none" stroke="#993C1D" stroke-width="1.2"/>
+<text x="514" y="880.6" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#2C2C2C" font-weight="400" text-anchor="start">What is version 1?</text>
+<rect x="702" y="860" width="226" height="30" rx="8" fill="#FAECE7" stroke="#993C1D"/>
+<text x="815" y="880.2" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#712B13" font-weight="600" text-anchor="middle">product</text>
+<text x="942" y="880.2" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#444444" font-weight="400" text-anchor="start">Brief, and checks to pass</text>
+<path d="M472 989 C 494 989, 484 913, 506 913" fill="none" stroke="#993C1D" stroke-width="1.2"/>
+<text x="514" y="918.6" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#2C2C2C" font-weight="400" text-anchor="start">How does it look?</text>
+<rect x="702" y="898" width="226" height="30" rx="8" fill="#FAECE7" stroke="#993C1D"/>
+<text x="815" y="918.2" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#712B13" font-weight="600" text-anchor="middle">designer</text>
+<text x="942" y="918.2" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#444444" font-weight="400" text-anchor="start">Screens and words</text>
+<path d="M472 989 C 494 989, 484 951, 506 951" fill="none" stroke="#993C1D" stroke-width="1.2"/>
+<text x="514" y="956.6" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#2C2C2C" font-weight="400" text-anchor="start">How is it built?</text>
+<rect x="702" y="936" width="226" height="30" rx="8" fill="#FAECE7" stroke="#993C1D"/>
+<text x="815" y="956.2" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#712B13" font-weight="600" text-anchor="middle">architect</text>
+<text x="942" y="956.2" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#444444" font-weight="400" text-anchor="start">Phases and small tasks</text>
+<path d="M472 989 C 494 989, 484 989, 506 989" fill="none" stroke="#993C1D" stroke-width="1.2"/>
+<text x="514" y="994.6" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#2C2C2C" font-weight="400" text-anchor="start">Write the code</text>
+<rect x="702" y="974" width="226" height="30" rx="8" fill="#FAECE7" stroke="#993C1D"/>
+<text x="815" y="994.2" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#712B13" font-weight="600" text-anchor="middle">builder</text>
+<text x="942" y="994.2" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#444444" font-weight="400" text-anchor="start">One task, one pull request</text>
+<path d="M472 989 C 494 989, 484 1027, 506 1027" fill="none" stroke="#993C1D" stroke-width="1.2"/>
+<text x="514" y="1032.6" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#2C2C2C" font-weight="400" text-anchor="start">Is the code right?</text>
+<rect x="702" y="1012" width="226" height="30" rx="8" fill="#FAECE7" stroke="#993C1D"/>
+<text x="815" y="1032.2" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#712B13" font-weight="600" text-anchor="middle">reviewer</text>
+<text x="942" y="1032.2" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#444444" font-weight="400" text-anchor="start">New one every time</text>
+<path d="M472 989 C 494 989, 484 1065, 506 1065" fill="none" stroke="#993C1D" stroke-width="1.2"/>
+<text x="514" y="1070.6" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#2C2C2C" font-weight="400" text-anchor="start">Does it work?</text>
+<rect x="702" y="1050" width="226" height="30" rx="8" fill="#FAECE7" stroke="#993C1D"/>
+<text x="815" y="1070.2" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#712B13" font-weight="600" text-anchor="middle">tester</text>
+<text x="942" y="1070.2" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#444444" font-weight="400" text-anchor="start">Runs it like a user</text>
+<path d="M472 989 C 494 989, 484 1103, 506 1103" fill="none" stroke="#993C1D" stroke-width="1.2"/>
+<text x="514" y="1108.6" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#2C2C2C" font-weight="400" text-anchor="start">Is it safe?</text>
+<rect x="702" y="1088" width="226" height="30" rx="8" fill="#FAECE7" stroke="#993C1D"/>
+<text x="815" y="1108.2" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#712B13" font-weight="600" text-anchor="middle">security</text>
+<text x="942" y="1108.2" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#444444" font-weight="400" text-anchor="start">Login, money, personal data</text>
+<path d="M472 989 C 494 989, 484 1141, 506 1141" fill="none" stroke="#993C1D" stroke-width="1.2"/>
+<text x="514" y="1146.6" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#2C2C2C" font-weight="400" text-anchor="start">What would you pick?</text>
+<rect x="702" y="1126" width="226" height="30" rx="8" fill="#FAECE7" stroke="#993C1D"/>
+<text x="815" y="1146.2" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#712B13" font-weight="600" text-anchor="middle">advisor</text>
+<text x="942" y="1146.2" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#444444" font-weight="400" text-anchor="start">Works for you, not the team</text>
+<path d="M200 731 C 240 731, 226 1266, 262 1266" fill="none" stroke="#854F0B" stroke-width="2.5"/>
+<rect x="262" y="1232" width="210" height="68" rx="8" fill="#FAEEDA" stroke="#854F0B"/>
+<text x="367" y="1261.3" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" fill="#633806" font-weight="600" text-anchor="middle">Waits for your yes</text>
+<text x="367" y="1284.5" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#854F0B" font-weight="400" text-anchor="middle">Nobody goes past these</text>
+<path d="M472 1266 C 494 1266, 484 1209, 506 1209" fill="none" stroke="#854F0B" stroke-width="1.2"/>
+<text x="514" y="1214.6" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#2C2C2C" font-weight="400" text-anchor="start">1. Brief</text>
+<rect x="702" y="1194" width="226" height="30" rx="8" fill="#FAEEDA" stroke="#854F0B"/>
+<text x="815" y="1214.2" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#633806" font-weight="600" text-anchor="middle">Worth building?</text>
+<text x="942" y="1214.2" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#444444" font-weight="400" text-anchor="start">Before any planning</text>
+<path d="M472 1266 C 494 1266, 484 1247, 506 1247" fill="none" stroke="#854F0B" stroke-width="1.2"/>
+<text x="514" y="1252.6" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#2C2C2C" font-weight="400" text-anchor="start">2. Plan</text>
+<rect x="702" y="1232" width="226" height="30" rx="8" fill="#FAEEDA" stroke="#854F0B"/>
+<text x="815" y="1252.2" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#633806" font-weight="600" text-anchor="middle">The right phases?</text>
+<text x="942" y="1252.2" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#444444" font-weight="400" text-anchor="start">Before any code</text>
+<path d="M472 1266 C 494 1266, 484 1285, 506 1285" fill="none" stroke="#854F0B" stroke-width="1.2"/>
+<text x="514" y="1290.6" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#2C2C2C" font-weight="400" text-anchor="start">3. Merge</text>
+<rect x="702" y="1270" width="226" height="30" rx="8" fill="#FAEEDA" stroke="#854F0B"/>
+<text x="815" y="1290.2" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#633806" font-weight="600" text-anchor="middle">Accept this piece?</text>
+<text x="942" y="1290.2" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#444444" font-weight="400" text-anchor="start">Every pull request, by name</text>
+<path d="M472 1266 C 494 1266, 484 1323, 506 1323" fill="none" stroke="#854F0B" stroke-width="1.2"/>
+<text x="514" y="1328.6" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#2C2C2C" font-weight="400" text-anchor="start">4. Release</text>
+<rect x="702" y="1308" width="226" height="30" rx="8" fill="#FAEEDA" stroke="#854F0B"/>
+<text x="815" y="1328.2" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#633806" font-weight="600" text-anchor="middle">Give it to users?</text>
+<text x="942" y="1328.2" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#444444" font-weight="400" text-anchor="start">Every time</text>
+</svg>

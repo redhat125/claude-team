@@ -29,7 +29,10 @@ which one:
 More detail, when you want it:
 
 - [A complete example, from idea to release](docs/EXAMPLE.md)
+- **[The map: everything on one page](docs/MAP.md)**
 - [How it works: agents, files and rules](docs/HOW-IT-WORKS.md)
+- [Every agent and every command, with details](docs/AGENTS-AND-SKILLS.md)
+- [Inside the team: how agents are started and exchange text](docs/INSIDE.md)
 - [Talking to the lead](docs/TALKING-TO-THE-LEAD.md)
 - [Questions and problems](docs/FAQ.md)
 - [Improving this team over time](docs/IMPROVE-THE-TEAM.md)

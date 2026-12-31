@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 740" width="1080" height="740" role="img">
+<title>How messages move in the agent team</title><desc>You talk with the lead. The lead sends a task to each of the nine specialists and gets a report back. Agents never talk to each other. All of them read the same project files.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#5E5E5E" stroke-width="1.6"/></marker></defs>
+<rect width="1080" height="740" rx="16" fill="#FFFFFF"/>
+<rect x="410" y="30" width="260" height="72" rx="8" fill="#F1F1F0" stroke="#5E5E5E"/>
+<text x="540.0" y="61.3" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" fill="#2C2C2C" font-weight="600" text-anchor="middle">You</text>
+<text x="540.0" y="83.9" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#5E5E5E" font-weight="400" text-anchor="middle">Decide and approve</text>
+<path d="M540 110 L540 146" fill="none" stroke="#5E5E5E" stroke-width="1.5" marker-start="url(#a)" marker-end="url(#a)"/>
+<rect x="380" y="154" width="320" height="72" rx="8" fill="#EEEDFE" stroke="#534AB7"/>
+<text x="540.0" y="185.3" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" fill="#3C3489" font-weight="600" text-anchor="middle">Lead</text>
+<text x="540.0" y="207.9" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#534AB7" font-weight="400" text-anchor="middle">Writes tasks, reads reports</text>
+<path d="M435 234 L435 256 L157.5 256 L157.5 300" fill="none" stroke="#5E5E5E" stroke-width="1.5" marker-start="url(#a)" marker-end="url(#a)"/>
+<rect x="40" y="308" width="235" height="312" rx="10" fill="none" stroke="#993C1D" stroke-dasharray="5 4"/>
+<text x="157.5" y="336.6" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#712B13" font-weight="600" text-anchor="middle">Before any code</text>
+<rect x="54" y="352" width="207" height="56" rx="8" fill="#FAECE7" stroke="#993C1D"/>
+<text x="157.5" y="374.6" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#712B13" font-weight="600" text-anchor="middle">researcher</text>
+<text x="157.5" y="397.9" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#993C1D" font-weight="400" text-anchor="middle">Worth building?</text>
+<rect x="54" y="418" width="207" height="56" rx="8" fill="#FAECE7" stroke="#993C1D"/>
+<text x="157.5" y="440.6" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#712B13" font-weight="600" text-anchor="middle">product</text>
+<text x="157.5" y="463.9" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#993C1D" font-weight="400" text-anchor="middle">What is version 1?</text>
+<rect x="54" y="484" width="207" height="56" rx="8" fill="#FAECE7" stroke="#993C1D"/>
+<text x="157.5" y="506.6" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#712B13" font-weight="600" text-anchor="middle">designer</text>
+<text x="157.5" y="529.9" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#993C1D" font-weight="400" text-anchor="middle">Screens and words</text>
+<rect x="54" y="550" width="207" height="56" rx="8" fill="#FAECE7" stroke="#993C1D"/>
+<text x="157.5" y="572.6" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#712B13" font-weight="600" text-anchor="middle">architect</text>
+<text x="157.5" y="595.9" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#993C1D" font-weight="400" text-anchor="middle">Phases and tasks</text>
+<path d="M505 234 L505 276 L412.5 276 L412.5 300" fill="none" stroke="#5E5E5E" stroke-width="1.5" marker-start="url(#a)" marker-end="url(#a)"/>
+<rect x="295" y="308" width="235" height="312" rx="10" fill="none" stroke="#0F6E56" stroke-dasharray="5 4"/>
+<text x="412.5" y="336.6" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#085041" font-weight="600" text-anchor="middle">Writes the code</text>
+<rect x="309" y="352" width="207" height="56" rx="8" fill="#E1F5EE" stroke="#0F6E56"/>
+<text x="412.5" y="374.6" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#085041" font-weight="600" text-anchor="middle">builder</text>
+<text x="412.5" y="397.9" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#0F6E56" font-weight="400" text-anchor="middle">One task at a time</text>
+<path d="M575 234 L575 276 L667.5 276 L667.5 300" fill="none" stroke="#5E5E5E" stroke-width="1.5" marker-start="url(#a)" marker-end="url(#a)"/>
+<rect x="550" y="308" width="235" height="312" rx="10" fill="none" stroke="#185FA5" stroke-dasharray="5 4"/>
+<text x="667.5" y="336.6" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#0C447C" font-weight="600" text-anchor="middle">Checks the code</text>
+<rect x="564" y="352" width="207" height="56" rx="8" fill="#E6F1FB" stroke="#185FA5"/>
+<text x="667.5" y="374.6" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#0C447C" font-weight="600" text-anchor="middle">reviewer</text>
+<text x="667.5" y="397.9" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#185FA5" font-weight="400" text-anchor="middle">Reads the code</text>
+<rect x="564" y="418" width="207" height="56" rx="8" fill="#E6F1FB" stroke="#185FA5"/>
+<text x="667.5" y="440.6" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#0C447C" font-weight="600" text-anchor="middle">tester</text>
+<text x="667.5" y="463.9" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#185FA5" font-weight="400" text-anchor="middle">Uses it like a person</text>
+<rect x="564" y="484" width="207" height="56" rx="8" fill="#E6F1FB" stroke="#185FA5"/>
+<text x="667.5" y="506.6" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#0C447C" font-weight="600" text-anchor="middle">security</text>
+<text x="667.5" y="529.9" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#185FA5" font-weight="400" text-anchor="middle">Looks for misuse</text>
+<path d="M645 234 L645 256 L922.5 256 L922.5 300" fill="none" stroke="#5E5E5E" stroke-width="1.5" marker-start="url(#a)" marker-end="url(#a)"/>
+<rect x="805" y="308" width="235" height="312" rx="10" fill="none" stroke="#854F0B" stroke-dasharray="5 4"/>
+<text x="922.5" y="336.6" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#633806" font-weight="600" text-anchor="middle">Helps you decide</text>
+<rect x="819" y="352" width="207" height="56" rx="8" fill="#FAEEDA" stroke="#854F0B"/>
+<text x="922.5" y="374.6" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#633806" font-weight="600" text-anchor="middle">advisor</text>
+<text x="922.5" y="397.9" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#854F0B" font-weight="400" text-anchor="middle">Second opinion</text>
+<path d="M540 660 L540 628" fill="none" stroke="#5E5E5E" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="40" y="668" width="1000" height="56" rx="8" fill="#F1F1F0" stroke="#5E5E5E"/>
+<text x="540.0" y="691.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#2C2C2C" font-weight="600" text-anchor="middle">Files in the project</text>
+<text x="540.0" y="713.9" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#5E5E5E" font-weight="400" text-anchor="middle">Rules, plan, status, code. Every agent reads them. Agents never talk to each other.</text>
+</svg>

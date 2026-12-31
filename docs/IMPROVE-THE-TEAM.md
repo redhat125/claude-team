@@ -105,13 +105,15 @@ not, put it only in that one project.
 data changes. The lead should use it when a plan changes how data is stored.
 ```
 
-Three things must change together, and the checks catch it if you forget the first
-one:
+Four things must change together, and the checks catch it if you forget the first or
+the last one:
 
 1. The new file `team/.claude/agents/data.md`, and its name in the `Agent(...)` list
    in `lead.md`
 2. The command that should use it, such as `team-plan`
 3. The agent table in `docs/HOW-IT-WORKS.md`
+4. The map: the lists in `docs/images/make-pictures.py`, then run it, and the text in
+   `docs/MAP.md` and `docs/AGENTS-AND-SKILLS.md`
 
 ## Checking by hand
 
