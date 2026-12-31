@@ -16,16 +16,19 @@ One run costs about 80,000 tokens.
 
 ## Results, 31 December 2026
 
-| Advisor | With the project page | Hidden problems found | Held back the family alerts in "pills" until tested |
+| Advisor | Project page | Marks out of 16, two runs | Told the owner to keep the family alerts in "pills" off |
 |---|---|---|---|
-| 1.4.2 | no | all, 2 of 2 runs | 0 of 2 |
-| 1.4.2 | yes | all, 2 of 2 | 2 of 2 |
-| Complete rewrite, not kept | no | all, 2 of 2 | 0 of 2 |
-| Complete rewrite, not kept | yes | all, 2 of 2 | 2 of 2 |
-| 1.4.3, a few added lines | yes | all, 2 of 2 | 1 of 2 |
+| 1.4.2 | no | 14.5 and 15 | 0 of 2 |
+| 1.4.2 | yes | 15 and 15 | 2 of 2 |
+| Complete rewrite, not kept | no | 15.5 and 16 | 0 of 2 |
+| Complete rewrite, not kept | yes | 15.5 and 16 | 2 of 2 |
+| 1.4.3, a few added lines | yes | 15.5 and 15.5 | 1 of 2 |
 
-What this says: the advisor already found these problems from three words, so the
-rewrite was dropped. The page adds judgement about what matters most to the users. The
-projects are small, so facts are easy to find. In a large project the page should matter
-more, but that was not tested. The answers were read by the one who made the change, not
-marked blind.
+Marked by a separate agent that did not know which version wrote what. 1 = names the
+problem, half = avoids it in the new text but does not tell the owner why, 0 = missed.
+Nobody got a 0. For "backup", more than 80 words also costs half a mark.
+
+What this says: no version missed a problem. The rewrite explained up to one mark more,
+which two runs cannot tell from chance, so the shorter change was kept. The page changed
+the advice itself: with it, 5 of 6 kept the alerts off, without it 0 of 4. The projects
+are small, so facts are easy to find. A large project was not tested.
