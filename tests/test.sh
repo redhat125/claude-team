@@ -80,6 +80,17 @@ for f in .claude/agents/advisor.md .claude/agents/lead.md; do
 done
 pass "project page and advisor"
 
+# 4c4. The map shows every agent and every command
+for f in "$here"/docs/images/map.svg "$here"/docs/MAP.md; do
+  for a in "$here"/team/.claude/agents/*.md; do
+    grep -qw "$(basename "$a" .md)" "$f" || fail "$(basename "$f") does not show the agent $(basename "$a" .md). See docs/images/make-pictures.py"
+  done
+  for s in "$here"/team/.claude/skills/*/; do
+    grep -q "/$(basename "$s")" "$f" || fail "$(basename "$f") does not show /$(basename "$s"). See docs/images/make-pictures.py"
+  done
+done
+pass "map is complete"
+
 # 4d. Running a deploy or publish script asks first. Reading it does not.
 # A star in a rule matches any text. A star at the end after a space may also match nothing.
 asks() {
