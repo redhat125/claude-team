@@ -369,7 +369,7 @@ To change the team itself, see [Improving this team](docs/IMPROVE-THE-TEAM.md).
 | `team/.claude/agents/` | One file per agent: its job, tools and model |
 | `team/.claude/skills/` | One folder per `/team-` command |
 | `team/docs/team/RULES.md` | The rules all agents follow |
-| `team/docs/team/templates/` | Forms for the brief, spec, plan, status and release |
+| `team/docs/team/templates/` | Forms for the brief, spec, plan, status, release and the page about your project |
 | `prompts/` | The prompt that turns a chat into an idea file |
 | `team/team.sh` | The optional shortcut, copied to each project's main folder |
 | `install.sh` | Installs and updates the team in a project |

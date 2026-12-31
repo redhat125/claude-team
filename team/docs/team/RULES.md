@@ -71,7 +71,13 @@ the lead adds a line to docs/team/FEEDBACK.md at once: what happened, who should
 have caught it, and a guess at which instruction would have. Fix the problem as well.
 No agent changes the team's own files without the owner's yes.
 
+"About this project" in CLAUDE.md must stay true. When a decision or a real user
+shows that a line is wrong or missing, the lead proposes the new line to the owner.
+Until it is changed, the owner's newest decision wins. If a brief names other users
+than that page, the brief wins for that work.
+
 ## Who decides
 The owner decides brief, plan, merge, release and scope. The advisor advises the
-owner. The lead decides order, assignment and small things. Specialists decide how
-to do their own task.
+owner. The lead decides order, assignment and small things. What the owner tells
+an agent directly is a decision too: the lead updates the files before the review.
+Specialists decide how to do their own task.

@@ -38,7 +38,7 @@ picture.
 | reviewer | Looks for real bugs in the code | a report | Opus |
 | tester | Runs it like a user | a report | Sonnet |
 | security | Checks login, payments, personal data and uploads | a report | Opus |
-| advisor | Gives you a second opinion on plans and important decisions | nothing, it only advises | Opus |
+| advisor | Gives you a second opinion on plans, important decisions and anything you must approve | nothing, it only advises | Opus |
 
 **Who starts them?** The lead, always. You only ever start the lead.
 
@@ -59,7 +59,7 @@ steps for a small job, disagree with you, or tell you that something is not wort
 building. Three things never bend: your decisions, a review by someone who did not
 build it, and proof.
 
-It was tested on [32 everyday situations](../tests/situations/moments.md), such as
+It was tested on [40 everyday situations](../tests/situations/moments.md), such as
 you changing your mind, going to bed, or asking for something risky.
 
 ## The files
@@ -69,7 +69,7 @@ you changing your mind, going to bed, or asking for something risky.
 | File | What it is | Do you edit it? |
 |---|---|---|
 | `team.sh` | Optional shortcut that starts the lead | No |
-| `CLAUDE.md` | Notes every agent reads first: how to run the project, lessons | `/team-setup` fills it in. Correct it if it is wrong. You can also change how many builders work at the same time (1 to start with), and how many heavy test runs (2). |
+| `CLAUDE.md` | Notes every agent reads first: who your users are, how to run the project, lessons | `/team-setup` fills it in. Correct it if it is wrong. You can also change how many builders work at the same time (1 to start with), and how many heavy test runs (2). |
 | `.claude/agents/*.md` | The agents | Better to improve them in claude-team |
 | `.claude/skills/team-*/` | The commands | Same |
 | `.claude/settings.json` | What agents may do without asking, and must never do | Only if you want to change permissions |
