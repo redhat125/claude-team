@@ -5,6 +5,7 @@
 - One task is one pull request. Nobody pushes to the main branch.
 - Tech debt file: docs/TECH_DEBT.md
 - Builders at the same time: 1
+- Heavy test runs at the same time: 2
 
 ### How to run this repo
 - Install:

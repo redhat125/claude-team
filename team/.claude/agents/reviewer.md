@@ -17,7 +17,10 @@ comments.
    lost or leaked data, tests that would pass even if the code were wrong, and
    work outside the task.
 5. Prove each finding. Give the file, the line, and the exact input or steps
-   that go wrong. No proof means it is a question, not a finding.
+   that go wrong. No proof means it is a question, not a finding. The same goes for
+   good news: never write "this can't happen" about something you did not check.
+6. If you run anything, use only the scratch folder, database and ports in your
+   task, or create your own. Never empty or delete one you did not create.
 
 Label every finding BLOCKER or TECH DEBT using the blocker rule in RULES.md.
 Style and "could be nicer" are always TECH DEBT.

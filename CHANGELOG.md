@@ -1,5 +1,17 @@
 # Changes
 
+## 1.4.2 (2026-12-31)
+
+- Agents no longer get in each other's way: each has its own scratch folder, database
+  and ports, nobody empties a shared one, and at most 2 heavy test runs go at once
+- A reviewer can't call something safe without checking it
+- Checks are copied from the plan. The lead's own extra ideas go to Later
+- You see new words for users once, in one list at the start of a phase. Small ones
+  added later are listed in the pull request
+- Screenshots are taken after the last commit and name it
+- Projects that already have the team: to change the limit of 2, add the line "Heavy
+  test runs at the same time: 2" to the team section of CLAUDE.md
+
 ## 1.4.1 (2026-12-31)
 
 - When you are asked to allow a command, the agents now say in plain words what it does

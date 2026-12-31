@@ -69,7 +69,7 @@ you changing your mind, going to bed, or asking for something risky.
 | File | What it is | Do you edit it? |
 |---|---|---|
 | `team.sh` | Optional shortcut that starts the lead | No |
-| `CLAUDE.md` | Notes every agent reads first: how to run the project, lessons | `/team-setup` fills it in. Correct it if it is wrong. You can also change how many builders work at the same time (1 to start with). |
+| `CLAUDE.md` | Notes every agent reads first: how to run the project, lessons | `/team-setup` fills it in. Correct it if it is wrong. You can also change how many builders work at the same time (1 to start with), and how many heavy test runs (2). |
 | `.claude/agents/*.md` | The agents | Better to improve them in claude-team |
 | `.claude/skills/team-*/` | The commands | Same |
 | `.claude/settings.json` | What agents may do without asking, and must never do | Only if you want to change permissions |
@@ -122,9 +122,13 @@ money, leaks data, crashes, stops a main task, breaks something that worked, or
 tells a user something untrue that matters, or fails a written check. Everything else goes to the tech debt file. After two rounds of
 fixes, you decide.
 
-**No drift.** Every task must point to a line in the approved plan.
+**No drift.** Every task must point to a line in the approved plan. Its checks are
+copied from the plan.
 
 **No false "done".** A pass needs proof, such as test output or a screenshot.
+
+**No getting in each other's way.** Each agent uses its own scratch folder, database
+and ports, and at most 2 heavy test runs go at once.
 
 **What is enforced, and what is only an instruction?**
 

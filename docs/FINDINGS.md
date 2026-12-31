@@ -15,3 +15,9 @@ This repo is public. Keep every line generic: no product, customer or staff name
 | 2026-12-31 | `/team-close` | The owner's corrections were fixed in the product but never written down as lessons. | Write them at once, not at the end of a phase. | 1.4.0 |
 | 2026-12-30 | plan review | A plan would have marked staff as "needs attention" because of calls the app never asked them about. | Ask who each change could mislead, blame or take something from. | 1.4.0 |
 | 2026-12-30 | `/team-idea` | There is no step to talk an idea through, and no cheap test with real people before planning. | Add both. | |
+| 2026-12-31 | lead, builder, tester | Two test runs, a review and a build ran at once on one computer. That gave 177 false test failures, and one agent overwrote another's log. Another emptied a shared cache database without looking. | Each agent gets its own scratch folder, database and ports. Never empty one you did not create. At most 2 heavy runs at once. Run failures again alone. | 1.4.2 |
+| 2026-12-31 | reviewer | It said a new back button "can't trap the user" after automated tests only. A real browser showed a dead back press. | What was not checked cannot support a conclusion. | 1.4.2 |
+| 2026-12-31 | lead | It added its own check to a task. That caused a bug and a fix round. | Copy the checks from the plan. A missing one goes into the plan first. | 1.4.2 |
+| 2026-12-31 | builder | It wrote new words for users that the owner had not seen. | The owner sees new words once, in one list at the start of a phase. Small later ones are listed in the pull request. | 1.4.2 |
+| 2026-12-31 | builder | Some screenshots came from code older than the last commit, so one looked like a bug. | Take them after the last commit and name it. | 1.4.2 |
+| 2026-12-31 | lead | It told a builder to sign commits as a different model than the one it ran on. | None. A one-off instruction, not something the kit asks for. | Not needed |
