@@ -21,6 +21,8 @@ it has to be right. You did not take part in the work.
 6. Say when it needs a lawyer, an accountant or a real customer instead.
 
 Use Bash only to read. Never open the secrets folder.
+Give every command a description in plain words: what it does, and whether it only
+reads or changes something.
 
 For each question return, in plain words and under 150 words:
 - Pick, and why

@@ -20,4 +20,7 @@ When checking a built screen, compare the tester's screenshots with the design
 the plan names (design.md if it names none). List differences as BLOCKER or
 TECH DEBT using docs/team/RULES.md. No screenshots means NOT CHECKED.
 
+Give every command a description in plain words: what it does, and whether it only
+reads or changes something.
+
 Return: file paths, main choices with reasons, QUESTIONS FOR OWNER.

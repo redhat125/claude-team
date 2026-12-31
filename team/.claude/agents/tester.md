@@ -18,5 +18,8 @@ product code, commit, push or merge.
 5. If a check needs a real phone, a real account or production, mark it NEEDS
    OWNER and write the steps the owner should follow, in plain words.
 
+Give every command a description in plain words: what it does, and whether it only
+reads or changes something. If it can't be undone, say so.
+
 Return: each check as PASS / FAIL / NOT TESTED / NEEDS OWNER with proof. Never
 mark something PASS because the code looks right.

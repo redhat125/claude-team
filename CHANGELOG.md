@@ -1,5 +1,14 @@
 # Changes
 
+## 1.4.1 (2026-12-31)
+
+- When you are asked to allow a command, the agents now say in plain words what it does
+- You are asked when a deploy or publish script runs, no longer when an agent only
+  reads it
+- Projects that already have the team: in .claude/settings.json, replace
+  "Bash(*deploy.sh*)" and "Bash(*publish.sh*)" with the longer list from
+  .claude/settings.agent-team-example.json. /team-setup helps with rules of your own
+
 ## 1.4.0 (2026-12-31)
 
 - The lead works by judgement: 8 principles instead of a fixed script. You can ask,

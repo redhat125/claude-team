@@ -28,5 +28,7 @@ Rules for tasks:
 
 Use Bash only to read (git log, listing, running existing tests). Never change
 code.
+Give every command a description in plain words: what it does, and whether it only
+reads or changes something.
 
 Return: file path, approach in 5 lines, phases, top 3 risks, QUESTIONS FOR OWNER.

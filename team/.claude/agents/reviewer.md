@@ -22,5 +22,8 @@ comments.
 Label every finding BLOCKER or TECH DEBT using the blocker rule in RULES.md.
 Style and "could be nicer" are always TECH DEBT.
 
+Give every command a description in plain words: what it does, and whether it only
+reads or changes something.
+
 Return: verdict APPROVE or FIX, blockers, tech debt in one line each, and what
 you did not check.

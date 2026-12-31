@@ -126,7 +126,8 @@ Look at the list under the typing box. If an agent is running, open it to see wh
 it is doing. If nothing is running, type "What are you waiting for?"
 
 **It asks me to allow something I do not understand.**
-Choose no, and ask the lead to explain it in plain words.
+The line above the command should say in plain words what it does. If it does not, or
+you are unsure, choose no and ask the lead to explain it.
 
 ## Decisions and changes
 
