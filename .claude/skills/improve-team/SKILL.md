@@ -7,7 +7,7 @@ disable-model-invocation: true
 
 Improve the team using: $ARGUMENTS
 
-1. Read CLAUDE.md, docs/IMPROVE-THE-TEAM.md and FINDINGS.md. Read the feedback.
+1. Read CLAUDE.md, docs/IMPROVE-THE-TEAM.md and docs/FINDINGS.md. Read the feedback.
 2. For each item, find the file under team/ that caused it. Read that whole file
    and docs/team/RULES.md before proposing anything.
 3. Decide for each item:
@@ -23,6 +23,6 @@ Improve the team using: $ARGUMENTS
    what the owner types or sees has changed.
 7. Run: bash tests/test.sh. Fix what fails. If the lead changed, also follow
    "Test the lead's judgement" in docs/IMPROVE-THE-TEAM.md, if the owner agrees
-   to the usage. Write in FINDINGS.md what was done.
+   to the usage. Fill in "Done in" in docs/FINDINGS.md.
 8. Commit, push the branch, open a pull request, and give the owner the link.
    Tell them how to update their projects after merging.

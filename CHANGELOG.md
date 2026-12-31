@@ -13,8 +13,8 @@
 - The plan review asks who could be misled, blamed or lose something. Plans show how
   many pull requests they need and how real people will use the result
 - Agents read only their own part of the plan
-- Lessons about the team are written down when they happen. New FINDINGS.md for lessons
-  from other chats
+- Lessons about the team are written down when they happen. New docs/FINDINGS.md for
+  lessons from other chats
 - Optional: a private page about you, outside every project (owner.template.md)
 - New guide: docs/TALKING-TO-THE-LEAD.md
 - Projects that already have the team: copy the new lines from

@@ -19,7 +19,7 @@ The lead writes team problems in `docs/team/FEEDBACK.md` in the project as soon 
 they happen, and `/team-close` sorts them. You can add lines yourself at any time.
 
 Lessons that come up somewhere else, such as in a normal Claude chat, go in
-[FINDINGS.md](../FINDINGS.md) in this repo. This repo is public, so leave out names of
+[FINDINGS.md](FINDINGS.md) in this repo. This repo is public, so leave out names of
 products and people.
 
 ## How to change the team
