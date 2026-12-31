@@ -61,6 +61,15 @@ done
 grep -q '^- Give every command a description' "$here/team/docs/team/RULES.md" || fail "RULES.md does not mention command descriptions"
 pass "commands are explained"
 
+# 4c2. Agents share one computer without getting in each other's way
+for a in builder tester reviewer; do
+  tr -s ' \n' ' ' < "$here/team/.claude/agents/$a.md" | grep -q 'scratch folder, database and ports in your task.*Never empty or delete one you did not create' \
+    || fail "$a.md does not say to use only its own scratch folder and database"
+done
+grep -q '^## Sharing one computer' "$here/team/docs/team/RULES.md" || fail "RULES.md has no rules for sharing one computer"
+grep -q '"Sharing one computer"' "$here/team/.claude/skills/team-build/SKILL.md" || fail "/team-build does not use the sharing rules"
+pass "sharing one computer"
+
 # 4d. Running a deploy or publish script asks first. Reading it does not.
 # A star in a rule matches any text. A star at the end after a space may also match nothing.
 asks() {

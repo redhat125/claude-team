@@ -11,12 +11,18 @@ Before starting:
 - Pull the main branch. Confirm the approved plan is on it. If not, stop.
 - Read STATUS.md. Skip tasks already merged. Continue unfinished ones.
 - List the phase's tasks and their order to the owner in a few lines, then go.
+- If the phase needs words for users that the owner has not approved yet, main error
+  messages included, show them all once in one list. Only the screens that use them
+  wait for the answer. Small ones added later follow the same style, are listed in
+  the pull request and do not stop the work.
 
 For each task, in dependency order. Never run more builders at once than CLAUDE.md
 allows (1 if it does not say):
 1. BUILD: send a builder the task, its checks and the exact files to read. Give
    every agent only its own part of the plan, by heading or line numbers.
-   Branch name: <slug>/<task id>.
+   Branch name: <slug>/<task id>. Copy the checks from the plan, word for word. If
+   one is missing, add it to the plan first and tell the owner. Your own extra
+   ideas go to Later. Follow "Sharing one computer" in docs/team/RULES.md.
 2. REVIEW: send a NEW reviewer the pull request. If the task touches login,
    permissions, payments, personal data, uploads or a public API, also send
    security.

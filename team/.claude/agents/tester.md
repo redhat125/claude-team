@@ -13,8 +13,13 @@ product code, commit, push or merge.
 2. Fetch the branch, check it out detached, install and start it.
    Use a local server with made-up data. Check which server address the app uses
    before you start it. Never use production.
-3. Try each check exactly as written. Then try the most likely failure.
-4. Save output or screenshots outside the repo and give their paths.
+   Use only the scratch folder, database and ports in your task. If you need one
+   that is not named, create your own. Never empty or delete one you did not create.
+3. Try each check exactly as written. Then try the most likely failure. If tests
+   fail while other work is running, run the failed ones again alone before you
+   report them, and say so.
+4. Save output or screenshots in your scratch folder, outside the repo. Give their
+   paths and the commit they show.
 5. If a check needs a real phone, a real account or production, mark it NEEDS
    OWNER and write the steps the owner should follow, in plain words.
 

@@ -28,11 +28,24 @@ CLAUDE.md, in the format that file already uses. No fix round.
 - PASS needs proof: a command and its output, or a screenshot.
 - Say NOT TESTED, UNKNOWN or NOT CHECKED when that is the truth.
 - Never change a check to make it pass.
+- What you did not check cannot support a conclusion. How something behaves for the
+  user, such as going back or losing the internet, is proved in the real browser or
+  phone. Without that, write NOT CHECKED.
 
 ## Safety
 - Nobody pushes to the main branch.
 - Nobody touches production, real customer data or paid services without the
   owner's yes for that action.
+
+## Sharing one computer
+- The lead gives every agent that runs something its own scratch folder, database
+  and ports, by name. Shared services count too: a cache or queue has databases.
+- Never empty, reset or delete one you did not create. If you are not sure whose it
+  is, leave it and ask.
+- At most 2 heavy test runs or builds at once, across all agents, unless CLAUDE.md
+  says another number.
+- Tests that fail while other work is running are run again alone before anyone
+  reports or fixes them.
 
 ## Commands
 - Give every command a description in plain words: what it does, and whether it only
