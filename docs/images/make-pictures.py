@@ -156,29 +156,41 @@ def journey():
     p.save("idea-to-release.svg")
 
 
+GROUPS = [
+    ("Before any code", "coral", [("researcher", "Worth building?"), ("product", "What is version 1?"), ("designer", "Screens and words"), ("architect", "Phases and tasks")]),
+    ("Writes the code", "teal", [("builder", "One task at a time")]),
+    ("Checks the code", "blue", [("reviewer", "Reads the code"), ("tester", "Uses it like a person"), ("security", "Looks for misuse")]),
+    ("Helps you decide", "amber", [("advisor", "Second opinion")]),
+]
+
+
 def messages():
-    p = Picture(900, 560, "How messages move in the agent team",
-                "You talk with the lead. The lead sends a task to each agent and gets a report back. Agents never talk to each other. All of them read the same project files.")
+    p = Picture(1080, 740, "How messages move in the agent team",
+                "You talk with the lead. The lead sends a task to each of the nine specialists and gets a report back. Agents never talk to each other. All of them read the same project files.")
 
-    def node(x, y, w, colour, name, note):
+    def node(x, y, w, h, colour, name, note, size=18):
         _, line, dark = COLOURS[colour]
-        p.box(x, y, w, 72, colour)
-        p.text(x + w / 2, y + 25, name, 19, dark, True, "middle")
-        p.text(x + w / 2, y + 50, note, 15, line, anchor="middle")
+        p.box(x, y, w, h, colour)
+        p.text(x + w / 2, y + h / 2 - 11, name, size, dark, True, "middle")
+        p.text(x + w / 2, y + h / 2 + 13, note, 14, line, anchor="middle")
 
-    node(320, 30, 260, "gray", "You", "Decide and approve")
-    p.path("M450 110 L450 152", start=True, end=True)
-    node(290, 160, 320, "purple", "Lead", "Writes tasks, reads reports")
-    names = [("Builder", "Writes code"), ("Reviewer", "Reads code"), ("Tester", "Runs the app"), ("Advisor", "Second opinion")]
-    for i, (name, note) in enumerate(names):
-        x = 40 + i * 213
-        c = x + 90
-        out = 380 + i * 47
-        bend = 268 if i in (0, 3) else 292
-        p.path(f"M{out} 240 L{out} {bend} L{c} {bend} L{c} 322", start=True, end=True)
-        node(x, 330, 180, "teal", name, note)
-        p.path(f"M{c} 442 L{c} 410", end=True)
-    node(40, 450, 820, "gray", "Files in the project", "Rules, plan, status, code. Every agent reads them. Agents never talk to each other.")
+    node(410, 30, 260, 72, "gray", "You", "Decide and approve")
+    p.path("M540 110 L540 146", start=True, end=True)
+    node(380, 154, 320, 72, "purple", "Lead", "Writes tasks, reads reports")
+    w = 235
+    for i, (title, colour, agents) in enumerate(GROUPS):
+        x = 40 + i * (w + 20)
+        c = x + w / 2
+        out = 435 + i * 70
+        bend = 256 if i in (0, 3) else 276
+        p.path(f"M{out} 234 L{out} {bend} L{c} {bend} L{c} 300", start=True, end=True)
+        _, line, dark = COLOURS[colour]
+        p.parts.append(f'<rect x="{x}" y="308" width="{w}" height="312" rx="10" fill="none" stroke="{line}" stroke-dasharray="5 4"/>')
+        p.text(c, 331, title, 16, dark, True, "middle")
+        for k, (name, note) in enumerate(agents):
+            node(x + 14, 352 + k * 66, w - 28, 56, colour, name, note, 16)
+    p.path("M540 660 L540 628", end=True)
+    node(40, 668, 1000, 56, "gray", "Files in the project", "Rules, plan, status, code. Every agent reads them. Agents never talk to each other.", 17)
     p.save("messages.svg")
 
 

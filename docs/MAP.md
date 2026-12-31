@@ -57,4 +57,5 @@ tester, security, advisor. The lead calls them. Details in
 
 </details>
 
-What happens inside, step by step: [Inside the team](INSIDE.md).
+- Details of all of them: [every agent and every command](AGENTS-AND-SKILLS.md)
+- What happens inside, step by step: [Inside the team](INSIDE.md)

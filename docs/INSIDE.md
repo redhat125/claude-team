@@ -6,9 +6,9 @@ instructions, and who decides. To see only what to type, use [the map](MAP.md).
 The lead is the only one that starts agents. Agents never talk to each other. Each one
 gets a written message from the lead, works alone, and sends a report back.
 
-![You talk with the lead. The lead sends tasks to agents and gets reports back. All read the same files.](images/messages.svg)
+![You talk with the lead. The lead sends tasks to nine specialists and gets reports back. All read the same files.](images/messages.svg)
 
-The other specialists work in the same way.
+What each of them does: [every agent and every command](AGENTS-AND-SKILLS.md).
 
 ## What the parts are
 

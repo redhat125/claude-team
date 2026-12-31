@@ -113,7 +113,7 @@ the last one:
 2. The command that should use it, such as `team-plan`
 3. The agent table in `docs/HOW-IT-WORKS.md`
 4. The map: the lists in `docs/images/make-pictures.py`, then run it, and the text in
-   `docs/MAP.md`
+   `docs/MAP.md` and `docs/AGENTS-AND-SKILLS.md`
 
 ## Checking by hand
 

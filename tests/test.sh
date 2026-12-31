@@ -81,13 +81,16 @@ done
 pass "project page and advisor"
 
 # 4c4. The map shows every agent and every command
-for f in "$here"/docs/images/map.svg "$here"/docs/MAP.md; do
+for f in "$here"/docs/images/map.svg "$here"/docs/MAP.md "$here"/docs/AGENTS-AND-SKILLS.md; do
   for a in "$here"/team/.claude/agents/*.md; do
     grep -qw "$(basename "$a" .md)" "$f" || fail "$(basename "$f") does not show the agent $(basename "$a" .md). See docs/images/make-pictures.py"
   done
   for s in "$here"/team/.claude/skills/*/; do
     grep -q "/$(basename "$s")" "$f" || fail "$(basename "$f") does not show /$(basename "$s"). See docs/images/make-pictures.py"
   done
+done
+for a in "$here"/team/.claude/agents/*.md; do
+  grep -qiw "$(basename "$a" .md)" "$here/docs/images/messages.svg" || fail "messages.svg does not show the agent $(basename "$a" .md)"
 done
 pass "map is complete"
 
