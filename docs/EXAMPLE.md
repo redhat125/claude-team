@@ -81,6 +81,28 @@ adding a large library. You type to it:
 Don't add a new library for this. Keep it simple.
 ```
 
+**You are asked something you can't answer.**
+
+```text
+Lead:  How long should we keep a list of who borrowed what? It affects privacy,
+       and deleted history can't come back.
+       My pick:       1 year, then remove the names.
+       The advisor's: delete the names after 3 months. Asha only looks at recent
+       loans, and a year of names is more than she needs.
+       We differ on how long, not on removing names. Which one do you want?
+
+You:   3 months
+```
+
+**It needs a key.**
+
+```text
+Lead:  I need the key of your email service, to send one test mail. Please don't
+       paste it here. In a normal Terminal window, in the project's folder, run:
+       ./secret.sh fill mail-test-key
+       Then say "done". Other work carries on.
+```
+
 **You change your mind about something bigger.** You tell the lead instead:
 
 ```text

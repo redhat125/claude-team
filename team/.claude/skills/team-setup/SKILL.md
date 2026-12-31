@@ -11,7 +11,7 @@ Get this repo ready for the team. Do not start any project work.
    - this folder is a git repo with a GitHub remote called origin
    - "gh auth status" shows a signed-in account
    - .claude/agents, .claude/skills and docs/team exist
-   - .claude/worktrees/ is in .gitignore
+   - .claude/worktrees/ and the secrets folder are in .gitignore
    - if .claude/settings.agent-team-example.json exists, its rules are missing
      from .claude/settings.json. Show the owner the lines to add.
    - scripts or commands in this repo that deploy, publish, or change production

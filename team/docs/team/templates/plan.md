@@ -3,6 +3,9 @@
 ## Approach
 Five lines at most.
 
+- Pull requests in total:
+- How real people will use the result:
+
 ## Decisions that are expensive to undo
 | Decision | Why | Option rejected |
 |---|---|---|

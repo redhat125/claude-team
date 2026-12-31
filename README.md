@@ -1,7 +1,7 @@
 # claude-team
 
 A team of AI agents for Claude Code that takes an idea from research to release.
-You talk to one agent, the **lead**. It gives work to eight specialists, checks
+You talk to one agent, the **lead**. It gives work to nine specialists, checks
 the results, and stops only when it needs a decision from you.
 
 Install it into any project, new or existing.
@@ -30,6 +30,7 @@ More detail, when you want it:
 
 - [A complete example, from idea to release](docs/EXAMPLE.md)
 - [How it works: agents, files and rules](docs/HOW-IT-WORKS.md)
+- [Talking to the lead](docs/TALKING-TO-THE-LEAD.md)
 - [Questions and problems](docs/FAQ.md)
 - [Improving this team over time](docs/IMPROVE-THE-TEAM.md)
 
@@ -211,6 +212,10 @@ or, without a file:
 /team-go An app to remember who borrowed my books
 ```
 
+*Already half built, or the brief is ready?* Say so:
+`/team-go finish the members area, the brief is docs/brief.md`. It reads what exists,
+asks if the brief still holds, and starts at the plan.
+
 The lead tells you the project's **short name**, such as `book-lender`. From now
 on you use the short name, not the file.
 
@@ -218,13 +223,16 @@ on you use the short name, not the file.
 
 ## Part D: while it works
 
+You can talk to the lead at any time: ask, change your mind, say "wait" or "ask the
+advisor". See [Talking to the lead](docs/TALKING-TO-THE-LEAD.md).
+
 The lead goes through these stages by itself. You do **not** type a command for
 each one.
 
 | Stage | Who works | Where it stops for you |
 |---|---|---|
 | Idea | researcher, product | **Decision 1:** is this worth building, and is this the right version 1? |
-| Plan | product, designer, architect, reviewer | **Decision 2:** are these the right phases? Then merge the plan. |
+| Plan | product, designer, architect, reviewer, advisor | **Decision 2:** are these the right phases? Then merge the plan. |
 | Build, task by task | builder, reviewer, tester, and security when needed | **Decision 3:** merge this finished piece? |
 | Release | tester, security | **Decision 4:** give it to real users? |
 
@@ -234,7 +242,11 @@ At each stop, answer in plain words:
 - `yes, merge it`
 - `Move the search screen to phase 2`
 - `Explain the second risk more simply`
+- `Ask the advisor`
 - `Stop here. I want to think.`
+
+If it needs a password or key, it makes a file for you to fill in. Never type one in
+the chat.
 
 Claude Code may also show its own box asking to allow an action, such as merging.
 Read it, and allow it if it matches what you just agreed to.

@@ -7,11 +7,20 @@ disable-model-invocation: true
 
 Run this project: $ARGUMENTS
 
-1. Find where it stands. If given an idea file or an idea in words with no
-   project yet, start at IDEA. If given a slug, read
-   docs/projects/<slug>/STATUS.md, check it against git and pull requests, and
-   continue from the first unfinished step.
-2. Tell the owner in one line which step you are starting from.3. For each stage, read the file and follow its steps in full:
+1. Find where it stands.
+   - An idea with no project yet: start at IDEA.
+   - A slug: read docs/projects/<slug>/STATUS.md, check it against git and pull
+     requests, and continue from the first unfinished step. Look at unfinished
+     branches before starting anything again.
+   - A project that is already half built, or a brief the owner already approved:
+     read the code, the open work and the documents that exist. Tell the owner in
+     a few lines what is built, what is left and what no longer fits the brief,
+     and ask if the brief still holds. On yes, create STATUS.md with the BRIEF
+     gate approved, list where the real brief, designs and debts live, and start
+     at PLAN. Do not write those documents again.
+2. Tell the owner where you are starting. If time has passed, add what happened
+   since, and what waits for them in the order to do it.
+3. For each stage, read the file and follow its steps in full:
    - IDEA: .claude/skills/team-idea/SKILL.md
    - PLAN: .claude/skills/team-plan/SKILL.md
    - BUILD, one phase at a time: .claude/skills/team-build/SKILL.md

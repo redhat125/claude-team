@@ -38,6 +38,7 @@ picture.
 | reviewer | Looks for real bugs in the code | a report | Opus |
 | tester | Runs it like a user | a report | Sonnet |
 | security | Checks login, payments, personal data and uploads | a report | Opus |
+| advisor | Gives you a second opinion on plans and important decisions | nothing, it only advises | Opus |
 
 **Who starts them?** The lead, always. You only ever start the lead.
 
@@ -51,6 +52,16 @@ picture.
 lead tells it exactly which files to read. This is why everything is written
 down.
 
+## Judgement, not a checklist
+
+The lead has eight principles instead of a rule for everything. It may shorten the
+steps for a small job, disagree with you, or tell you that something is not worth
+building. Three things never bend: your decisions, a review by someone who did not
+build it, and proof.
+
+It was tested on [32 everyday situations](../tests/situations/moments.md), such as
+you changing your mind, going to bed, or asking for something risky.
+
 ## The files
 
 ### Made for you when you install
@@ -62,9 +73,10 @@ down.
 | `.claude/agents/*.md` | The agents | Better to improve them in claude-team |
 | `.claude/skills/team-*/` | The commands | Same |
 | `.claude/settings.json` | What agents may do without asking, and must never do | Only if you want to change permissions |
+| `secret.sh` and `secrets/` | Passwords and keys, kept out of the chat and out of git. See [Talking to the lead](TALKING-TO-THE-LEAD.md#passwords-keys-and-one-time-codes). | You fill in the values |
 | `docs/team/RULES.md` | The team rules | Same as the agents |
 | `docs/TECH_DEBT.md` | Small problems to fix later. If your project already has a `TECH_DEBT.md` in its main folder, that one is used instead. | You can add lines |
-| `docs/team/FEEDBACK.md` | Problems with the team itself | You can add lines |
+| `docs/team/FEEDBACK.md` | Problems with the team itself. The lead adds them as they happen. | You can add lines |
 
 ### Made by you
 
@@ -95,7 +107,9 @@ The architect splits the work and you approve it. The rules it follows:
 - Each phase ends with something you can try.
 - The riskiest unknown comes first, so you find out early if it will not work.
 - Work that other work depends on comes first.
-- One task is one pull request, small enough to review in one sitting.
+- One task is one pull request, small enough to review in one sitting. Tiny ones are
+  joined, because each one costs you a merge and at least three agent runs.
+- The plan says how real people will use the result, not only what gets built.
 
 You can change the phases at Decision 2, and again between phases.
 
@@ -105,7 +119,7 @@ These are in [`RULES.md`](../team/docs/team/RULES.md).
 
 **No loops.** Only a **blocker** gets fixed right away. A blocker loses data or
 money, leaks data, crashes, stops a main task, breaks something that worked, or
-fails a written check. Everything else goes to the tech debt file. After two rounds of
+tells a user something untrue that matters, or fails a written check. Everything else goes to the tech debt file. After two rounds of
 fixes, you decide.
 
 **No drift.** Every task must point to a line in the approved plan.
@@ -119,7 +133,9 @@ fixes, you decide.
 | Merging a pull request shows you a question first | Enforced by `settings.json` |
 | Commands that look like a release, a deploy or a server login ask you first | Enforced for common commands. `/team-setup` adds the ones your project has. |
 | Common ways to push to main, and force pushes, are blocked | Enforced for those commands |
-| Agents cannot open `.env` with the file reader | Enforced for the reader only |
+| Agents cannot open `.env` or `secrets/` with the file reader | Enforced for the reader and simple commands such as `cat`. A program can still open them. |
+| Using a password or key shows you the command first | Enforced by `settings.json`, when it is used through `secret.sh` |
+| The advisor cannot edit files with the edit tools | Enforced. It can run commands, and is told to only read. |
 | Specialists cannot start other agents | Enforced |
 | Only two fix rounds, proof for every pass, staying on plan | Instruction. Usually followed, not guaranteed. |
 

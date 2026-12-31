@@ -11,12 +11,13 @@ Close out: $ARGUMENTS
 2. List what went wrong: bugs found late, wrong assumptions, extra fix rounds.
 3. For each one that could happen again, propose ONE line for CLAUDE.md. Merge
    with an existing rule if there is one. Keep team lessons to 20 lines.
-4. Separately, note anything the TEAM did badly that would hurt any project,
-   such as an agent skipping proof or an unclear instruction. Add it to
-   docs/team/FEEDBACK.md with the date, the agent, what happened and the fix you
-   suggest. The owner takes these back to the claude-team repo.
+4. Read docs/team/FEEDBACK.md, where lessons about the team were written as they
+   happened. Add any that are missing, join repeats, and leave out what is only
+   true for this product. If lines are left, tell the owner the command to take
+   them back: /improve-team <path to this FEEDBACK.md>, in the claude-team repo.
 5. Sort the tech debt file named in CLAUDE.md: do before release, do later, drop.
-6. List leftover worktrees and merged branches. Ask before removing any. Never
+6. Run ./secret.sh list. Offer to remove what nothing needs any more.
+   List leftover worktrees and merged branches. Ask before removing any. Never
    remove one with unmerged work.
 7. Show the owner all of this and wait for a yes before changing CLAUDE.md.
 8. Commit in a docs pull request. Then tell the owner how to start the
