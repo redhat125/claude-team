@@ -70,6 +70,16 @@ grep -q '^## Sharing one computer' "$here/team/docs/team/RULES.md" || fail "RULE
 grep -q '"Sharing one computer"' "$here/team/.claude/skills/team-build/SKILL.md" || fail "/team-build does not use the sharing rules"
 pass "sharing one computer"
 
+# 4c3. The project page and "ask the advisor"
+grep -q '^### About this project' "$here/team/CLAUDE.section.md" || fail "the team section has no 'About this project'"
+for f in .claude/agents/advisor.md .claude/agents/designer.md docs/team/RULES.md .claude/skills/team-setup/SKILL.md .claude/skills/team-go/SKILL.md .claude/skills/team-idea/SKILL.md .claude/skills/team-close/SKILL.md; do
+  tr -s ' \n' ' ' < "$here/team/$f" | grep -q 'About this project' || fail "$f does not use 'About this project'"
+done
+for f in .claude/agents/advisor.md .claude/agents/lead.md; do
+  tr -s ' \n' ' ' < "$here/team/$f" | grep -q '"ask the advisor"' || fail "$f does not say that 'ask the advisor' is enough"
+done
+pass "project page and advisor"
+
 # 4d. Running a deploy or publish script asks first. Reading it does not.
 # A star in a rule matches any text. A star at the end after a space may also match nothing.
 asks() {

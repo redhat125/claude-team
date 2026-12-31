@@ -1,5 +1,17 @@
 # Changes
 
+## 1.4.3 (2026-12-31)
+
+- "Ask the advisor" is all you need to type, for a plan, a choice, words, a screen, a
+  price or a message. The lead prepares it and the advisor works out what to check
+- For a list or a text it shows only what should change. If nothing is wrong it says so
+- The lead offers the advisor when you must approve something users will see or pay
+- New: "About this project" in CLAUDE.md, 10 lines about who your users are and what
+  helps them. Every agent reads it. The lead writes it, you agree to it
+- Projects that already have the team: nothing to do by hand. The next /team-go drafts
+  the page and shows it to you
+- Tested on six made-up projects and 15 everyday situations: tests/situations/
+
 ## 1.4.2 (2026-12-31)
 
 - Agents no longer get in each other's way: each has its own scratch folder, database

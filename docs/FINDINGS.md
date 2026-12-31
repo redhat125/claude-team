@@ -21,3 +21,5 @@ This repo is public. Keep every line generic: no product, customer or staff name
 | 2026-12-31 | builder | It wrote new words for users that the owner had not seen. | The owner sees new words once, in one list at the start of a phase. Small later ones are listed in the pull request. | 1.4.2 |
 | 2026-12-31 | builder | Some screenshots came from code older than the last commit, so one looked like a bug. | Take them after the last commit and name it. | 1.4.2 |
 | 2026-12-31 | lead | It told a builder to sign commits as a different model than the one it ran on. | None. A one-off instruction, not something the kit asks for. | Not needed |
+| 2026-12-31 | advisor, lead | To get useful advice on a list of words, the owner needed a long prompt saying what to check. | "Ask the advisor" is enough. The lead prepares it, the advisor works out the angle. | 1.4.3 |
+| 2026-12-31 | all agents | The users were described in a long document that no agent was pointed to. | A short "About this project" in CLAUDE.md, which every agent reads. | 1.4.3 |

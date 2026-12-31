@@ -27,6 +27,11 @@ Get this repo ready for the team. Do not start any project work.
    start, test, lint and build. Run the safe ones to prove they work. Never run
    anything that deploys, deletes data or touches production. If the repo has
    no code yet, write "No code yet. Fill in after phase 1."
+   Fill in "About this project" the same way, using
+   docs/team/templates/about.md. Add that heading if an older install lacks it.
+   Take the facts from the documents and the code, ask only what you cannot find,
+   and show the owner the lines before you save them. If there is only an idea so
+   far, leave it: /team-go fills it in once the brief is approved.
 3. Read the rest of CLAUDE.md. If something contradicts docs/team/RULES.md, show
    the owner both lines and ask which one wins.
 4. Builders work in fresh copies of the repo, which do not contain ignored files

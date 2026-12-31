@@ -13,7 +13,7 @@ carries on.
 | Think aloud | `What if members could write reviews?` | Gives its view and saves the idea. Builds nothing. |
 | Change something | `A book can have several copies` | Says what it costs first, and holds only the affected part |
 | Pause | `Wait` or `Stop` | Stops, keeps the work, says what is half done |
-| Get help choosing | `Ask the advisor` | Gets an independent opinion and shows you both |
+| Get help choosing | `Ask the advisor` | Gets an independent opinion and shows you both. No explanation needed. |
 | Choose later | `I'll decide later` | Writes it down and says when it will be needed |
 | Know what waits for you | `What do I need to do?` | A short list, in the right order |
 | Disagree | `No, do it my way` | Says its concern once, then does it |
@@ -28,7 +28,13 @@ look anything up, so for a real check, just ask normally.
 
 The advisor works for you, not for the team. The lead calls it by itself when a
 decision affects users, money, data, privacy, scope or a release, or is hard to
-undo. It also checks every plan. You can call it for anything else.
+undo. It also checks every plan. You can call it for anything else: a list of words,
+a screen, a price, a message to customers. Type only `Ask the advisor`. It works out
+what to check. It is not a yes, so nothing is approved until you say so.
+
+It knows your users from "About this project" in your project's `CLAUDE.md`, about 10
+lines that the lead writes and you agree to. If a line there is wrong, tell the lead:
+every agent reads it. If the project is public, so is that page.
 
 It does not hear what the lead would choose. You see both opinions, and first of all
 whether they differ. The advisor cannot change files, and it can never say yes for

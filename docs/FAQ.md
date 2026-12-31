@@ -132,8 +132,8 @@ you are unsure, choose no and ask the lead to explain it.
 ## Decisions and changes
 
 **I don't know what to answer.**
-Type `ask the advisor`. It looks at the real files and gives you its own opinion. For
-important decisions the lead does this by itself.
+Type `ask the advisor`. You don't have to say what to check. It looks at the real files
+and gives you its own opinion. For important decisions the lead does this by itself.
 
 **It needs a password or a key.**
 Never type it in the chat. The lead makes a file for it and tells you how to fill it

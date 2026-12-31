@@ -78,6 +78,9 @@ answers so that nobody can see which version wrote them, and have a new agent ma
 them with marking.md. Show me the scores and every answer below 2.
 ```
 
+After a change to `advisor.md`, use `tests/situations/advisor/README.md` in the same
+way.
+
 Keep the change only if it does not get worse. When something goes wrong in real use,
 add it to `moments.md` and `marking.md`, so that it is tested from then on.
 

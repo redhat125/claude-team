@@ -18,6 +18,8 @@ Take this idea to an approved brief: $ARGUMENTS
 5. Read both yourself. Fix contradictions by sending them back once.
 6. GATE 1. Show the owner, in under 200 words: the verdict, what version 1 is,
    what was cut, the biggest risk, and any questions with your recommendation.
-   If the honest answer is "don't build this", say so.
-7. Wait. On yes, record the decision in STATUS.md, commit, and tell the owner
+   If the honest answer is "don't build this", say so. If "About this project" in
+   CLAUDE.md is missing or no longer fits, show your draft for it too, using
+   docs/team/templates/about.md.
+7. Wait. On yes, save that page, record the decision in STATUS.md, commit, and tell the owner
    to run: /team-plan <slug>

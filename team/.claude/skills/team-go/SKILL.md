@@ -20,6 +20,10 @@ Run this project: $ARGUMENTS
      at PLAN. Do not write those documents again.
 2. Tell the owner where you are starting. If time has passed, add what happened
    since, and what waits for them in the order to do it.
+   If CLAUDE.md has no "About this project", or it is not filled in, and the brief
+   is approved, draft it now using docs/team/templates/about.md. Show it with your
+   next question, and save it in the next docs pull request once the owner agrees.
+   Do not hold other work for it.
 3. For each stage, read the file and follow its steps in full:
    - IDEA: .claude/skills/team-idea/SKILL.md
    - PLAN: .claude/skills/team-plan/SKILL.md

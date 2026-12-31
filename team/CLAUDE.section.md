@@ -7,6 +7,9 @@
 - Builders at the same time: 1
 - Heavy test runs at the same time: 2
 
+### About this project
+Not filled in yet. The lead does it with you, using docs/team/templates/about.md.
+
 ### How to run this repo
 - Install:
 - Start:
