@@ -14,7 +14,8 @@ Before starting:
 
 For each task, in dependency order. Never run more builders at once than CLAUDE.md
 allows (1 if it does not say):
-1. BUILD: send a builder the task, its checks and the exact files to read.
+1. BUILD: send a builder the task, its checks and the exact files to read. Give
+   every agent only its own part of the plan, by heading or line numbers.
    Branch name: <slug>/<task id>.
 2. REVIEW: send a NEW reviewer the pull request. If the task touches login,
    permissions, payments, personal data, uploads or a public API, also send
@@ -26,7 +27,8 @@ allows (1 if it does not say):
 5. Add tech debt to the file named in CLAUDE.md, in its own format. No fix round
    for it.
 6. GATE 3. Give the 4-line report and the pull request link. Ask the owner to
-   merge it. If other tasks do not depend on it, carry on with them.
+   merge it. Carry on with tasks that do not depend on it. If several wait, list
+   them in the order to merge, with one line each.
 7. After the merge, pull main and update STATUS.md.
 
 At the end of the phase, send the tester to check the whole phase on main. If

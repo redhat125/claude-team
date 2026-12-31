@@ -15,8 +15,12 @@ The team gets better in one circle:
 | True for any project: "The tester passed a check without running it" | Here, in `team/` |
 | Happened once and was minor | Nowhere yet. Wait until it happens again. |
 
-`/team-close` sorts this for you. Team problems go to `docs/team/FEEDBACK.md` in
-the project. You can add lines yourself at any time.
+The lead writes team problems in `docs/team/FEEDBACK.md` in the project as soon as
+they happen, and `/team-close` sorts them. You can add lines yourself at any time.
+
+Lessons that come up somewhere else, such as in a normal Claude chat, go in
+[FINDINGS.md](FINDINGS.md) in this repo. This repo is public, so leave out names of
+products and people.
 
 ## How to change the team
 
@@ -57,6 +61,25 @@ bash ~/claude-team/install.sh ~/dev/my-project
 
 Then save it in that project, as in README step B5. In the project's
 `FEEDBACK.md`, write the date under "Sent back" for the lines you handled.
+
+## Test the lead's judgement
+
+`bash tests/test.sh` checks the files. It cannot tell you if the lead still behaves
+well. After a bigger change to `lead.md` or `RULES.md`, use the exam in
+`tests/situations/`. It uses some of your Claude usage: about 90,000 tokens for every
+8 situations. In the normal session in this repo, say:
+
+```text
+Test the lead's judgement with tests/situations. Compare the version on main with this
+branch. Split the moments into 4 sheets. For each version and sheet, start a new
+agent that reads only that version's team/ folder and its sheet, and writes what the
+lead would do and the exact message to the owner. Do not show it marking.md. Mix the
+answers so that nobody can see which version wrote them, and have a new agent mark
+them with marking.md. Show me the scores and every answer below 2.
+```
+
+Keep the change only if it does not get worse. When something goes wrong in real use,
+add it to `moments.md` and `marking.md`, so that it is tested from then on.
 
 ## Keep the team good
 

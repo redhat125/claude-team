@@ -97,7 +97,10 @@ elif ! cmp -s "$here/team/settings.json.example" .claude/settings.json; then
 fi
 
 touch .gitignore
-for line in '.claude/worktrees/' '.claude/agent-team-updates/' '.claude/settings.local.json'; do
+# The whole secrets folder is ignored, unless the project already keeps files there in git.
+secrets='/secrets/'
+if [ -n "$(git ls-files secrets | head -1)" ]; then secrets='/secrets/*.txt'; fi
+for line in '.claude/worktrees/' '.claude/agent-team-updates/' '.claude/settings.local.json' "$secrets"; do
   if ! grep -qxF "$line" .gitignore; then
     if [ -s .gitignore ] && [ -n "$(tail -c1 .gitignore)" ]; then echo >> .gitignore; fi
     echo "$line" >> .gitignore

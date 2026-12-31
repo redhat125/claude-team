@@ -3,7 +3,10 @@
 - Updated: <date>
 - Now: <one line>
 - Next: <one line>
-- Waiting for owner: <decision, or nothing>
+
+## Waiting for the owner
+| What, in the order to do it | Since | What it blocks |
+|---|---|---|
 
 ## Gates
 | Gate | Approved by owner on | Notes |

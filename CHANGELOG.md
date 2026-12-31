@@ -1,5 +1,26 @@
 # Changes
 
+## 1.4.0 (2026-12-31)
+
+- The lead works by judgement: 8 principles instead of a fixed script. You can ask,
+  change your mind, pause or go away at any time. Tested on 32 everyday situations
+- New: the advisor, an independent second opinion for you. The lead calls it for
+  important decisions and every plan, or say "ask the advisor"
+- New: ./secret.sh and a secrets folder, so passwords, keys and one-time codes never
+  go in the chat or in git
+- /team-go can start on a half-built project with an existing brief, and tells you what
+  happened while you were away
+- The plan review asks who could be misled, blamed or lose something. Plans show how
+  many pull requests they need and how real people will use the result
+- Agents read only their own part of the plan
+- Lessons about the team are written down when they happen. New docs/FINDINGS.md for
+  lessons from other chats
+- Optional: a private page about you, outside every project (owner.template.md)
+- New guide: docs/TALKING-TO-THE-LEAD.md
+- Projects that already have the team: copy the new lines from
+  .claude/settings.agent-team-example.json into .claude/settings.json. /team-setup
+  shows you which ones
+
 ## 1.3.0 (2026-12-28)
 
 - Commands that deploy, publish, tag a release or log in to a server now ask you

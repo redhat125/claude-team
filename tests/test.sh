@@ -41,6 +41,18 @@ done < <(grep -rhoE '/team-[a-z]+' "$here/README.md" "$here/docs" "$here/team" |
 for c in $cmds; do grep -q "/$c" "$here/README.md" || fail "/$c is not in the README"; done
 pass "commands match the docs"
 
+# 4b. The lead stays short, the advisor cannot edit, nothing private is in this repo
+words="$(wc -w < "$here/team/.claude/agents/lead.md")"
+[ "$words" -le 800 ] || fail "lead.md has $words words. Keep it under 800: remove something."
+tools="$(sed -n 's/^tools: //p' "$here/team/.claude/agents/advisor.md")"
+case "$tools" in ''|*Write*|*Edit*|*Agent*) fail "the advisor must not be able to edit files or start agents" ;; esac
+if grep -q '^memory:' "$here/team/.claude/agents/advisor.md"; then fail "memory would let the advisor write files"; fi
+if [ -n "$(cd "$here" && git ls-files 2>/dev/null | grep -E '(^|/)(owner\.md|secrets/)' || true)" ]; then fail "a private file is in this repo"; fi
+grep -oE '^M[0-9]+' "$here/tests/situations/moments.md" | sort > "$tmp/moments"
+grep -oE '^\| M[0-9]+' "$here/tests/situations/marking.md" | tr -d '| ' | sort > "$tmp/marks"
+cmp -s "$tmp/moments" "$tmp/marks" || fail "moments.md and marking.md do not list the same situations"
+pass "lead, advisor and situations"
+
 # 5. Install into an empty repo
 new="$tmp/new project"; mkdir "$new"; git -C "$new" init -q
 bash "$here/install.sh" "$new" > "$tmp/out"
@@ -89,6 +101,33 @@ grep -qx -- '- Tech debt file: TECH_DEBT.md' "$own/CLAUDE.md" || fail "CLAUDE.md
 if grep -rn "docs/TECH_DEBT.md" "$own/.claude/agents" "$own/.claude/skills" "$own/docs/team"; then fail "a team file names a fixed tech debt file"; fi
 python3 -m json.tool "$own/.claude/settings.json" > /dev/null || fail "settings.json is not valid"
 pass "the project's own tech debt file"
+
+# 8c. Secrets: hidden, ignored by git, deleted after one use
+sec="$tmp/sec"; mkdir "$sec"; git -C "$sec" init -q
+bash "$here/install.sh" "$sec" > "$tmp/out"
+(
+  cd "$sec"; git add -A; git -c user.email=a@b.c -c user.name=x commit -qm start
+  ./secret.sh new mail-key "a test mail" > "$tmp/out"
+  if ./secret.sh run mail-key -- true 2> "$tmp/out"; then fail "ran with an empty secret"; fi
+  printf '  pa$$ "w\\rd\r\n' > secrets/mail-key.txt
+  ./secret.sh run mail-key -- sh -c 'printf "%s\n" "$MAIL_KEY"; printf "%s\n" "$MAIL_KEY" >&2; exit 7' > "$tmp/out" && fail "lost the exit code"
+  [ "$(grep -c '^\[hidden\]$' "$tmp/out")" = 2 ] || fail "a secret was shown"
+  ./secret.sh run mail-key -- sh -c '[ "$MAIL_KEY" = "pa\$\$ \"w\\rd" ]' || fail "a secret was changed on the way"
+  ./secret.sh new code "sign in" --once > "$tmp/out"; echo 123456 | ./secret.sh fill code > "$tmp/out"
+  ./secret.sh run code -- true > "$tmp/out"; [ ! -e secrets/code.once.txt ] || fail "a one-time code was kept"
+  ./secret.sh list > "$tmp/out"; grep -q '^mail-key: ready' "$tmp/out" || fail "a kept secret is gone"
+  if grep -q 'pa\$\$\|^code' "$tmp/out"; then fail "list shows too much"; fi
+  if ./secret.sh new ../x "y" 2> "$tmp/out"; then fail "accepted a bad name"; fi
+  [ -z "$(git status --porcelain)" ] || fail "git can see the secrets folder"
+  git worktree add -q "$tmp/sec-copy"; (cd "$tmp/sec-copy" && ./secret.sh list | grep -q '^mail-key: ready') || fail "not found from a builder's copy"
+  ./secret.sh remove mail-key > "$tmp/out"; [ ! -e secrets/mail-key.txt ] || fail "remove"
+  : > .gitignore
+  if ./secret.sh new other "x" 2> "$tmp/out"; then fail "made a file that git can see"; fi
+)
+track="$tmp/track"; mkdir -p "$track/secrets"; git -C "$track" init -q; echo x > "$track/secrets/real.yml"; git -C "$track" add -A
+bash "$here/install.sh" "$track" > "$tmp/out"
+grep -qxF '/secrets/*.txt' "$track/.gitignore" && ! grep -qxF '/secrets/' "$track/.gitignore" || fail "hid a project's own secrets folder"
+pass "secrets"
 
 # 9. Clear errors
 mkdir "$tmp/plain"

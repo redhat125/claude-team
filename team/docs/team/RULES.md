@@ -6,6 +6,7 @@ A finding is a BLOCKER only if it:
 - leaks data or lets someone see or do what they should not
 - crashes, or stops a user finishing a main task
 - breaks something that worked before
+- tells a user something untrue that matters, or blames someone unfairly
 - fails a check written in the task
 
 Everything else is TECH DEBT: add it to the tech debt file named in
@@ -32,8 +33,26 @@ CLAUDE.md, in the format that file already uses. No fix round.
 - Nobody pushes to the main branch.
 - Nobody touches production, real customer data or paid services without the
   owner's yes for that action.
+
+## Passwords, keys and one-time codes
+- Never ask for one in the chat. Run ./secret.sh new NAME "what it is for", add
+  --once for a one-time code, and tell the owner where to fill it in. Have
+  everything else ready before asking for a code, because codes expire.
+- Use it only with ./secret.sh run. Never open, print or copy a file in secrets/.
+- Kept ones stay for later use. Offer to remove one when nothing needs it.
+- Never ask for bank, payment or personal email passwords. The owner does those
+  steps.
+- If one appears in the chat anyway, do not repeat it. Say that the chat keeps it,
+  and suggest changing it if it opens anything real.
 - Secrets never go into code, commits, logs or reports.
 
+## Lessons
+When the owner corrects the team, a problem is found late, or proof was skipped,
+the lead adds a line to docs/team/FEEDBACK.md at once: what happened, who should
+have caught it, and a guess at which instruction would have. Fix the problem as well.
+No agent changes the team's own files without the owner's yes.
+
 ## Who decides
-The owner decides brief, plan, merge, release and scope. The lead decides order
-and assignment. Specialists decide how to do their own task.
+The owner decides brief, plan, merge, release and scope. The advisor advises the
+owner. The lead decides order, assignment and small things. Specialists decide how
+to do their own task.

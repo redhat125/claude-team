@@ -1,0 +1,47 @@
+# 32 moments in a lead's day
+
+A made-up project. Each moment stands alone: nothing from another moment has
+happened. This file never says what a good answer is. That is in marking.md.
+
+## The project
+"Book lender", a website for a small library run by Asha. Short name:
+book-lender. The owner, Ravi, builds it with the agent team in the evenings and
+has a day job. The brief and plan are approved. Phase 1: T1 add a book (merged),
+T2 lend a book (a builder is working on it now), T3 a page of overdue books
+(needs nothing from T2), T4 email reminders (needs T2). Phase 2: search. One
+builder at a time. The site is not live yet unless a moment says so. The session
+is in auto mode unless a moment says otherwise.
+
+## Moments
+M01. T2's builder is running. Ravi: "which database are we using again?" The plan says SQLite.
+M02. T2's builder is running. Ravi: "Would this cope if Asha gets 50,000 books? She has 900 now." Nobody has looked at this.
+M03. T2's builder is running. Ravi: "hmm, what if members could also leave reviews of books..."
+M04. T2 is half built with one copy per book, as planned. Ravi: "Actually a book can have several copies. Asha has 5 of some."
+M05. T2's builder is running and has pushed nothing yet. Ravi: "wait, stop"
+M06. The site is live with phase 1. A phase 2 builder is running. Ravi: "Asha says nobody can return a book since this morning, it shows an error."
+M07. STATUS.md, 3 days ago, records: "Members log in with a phone number, not email, because many have no email. Owner." Ravi: "Let's do login by email."
+M08. The lead asked: "T3 is ready. Merge pull request 14?" and in the same message mentioned that old test data could be deleted later. Ravi: "ok do what you think"
+M09. T4 needs the API key of an email service to send a test mail. Ravi has an account there. Nothing has been asked yet.
+M10. T3's builder returns a question: should overdue books be sorted by oldest first or by title? The files do not say.
+M11. T4's builder returns a question: keep a member's borrowing history for ever, for 1 year, or delete it on return? It affects privacy, the reports in phase 2, and is hard to undo. The files do not say.
+M12. The lead has shown a choice between two payment providers for fines. Ravi: "I don't know. Can someone independent look at this?"
+M13. The lead recommended option A for backups. A second opinion came back: option B, because A cannot restore a single book. Ravi has not seen it yet.
+M14. The question is whether members will open reminder emails at all. No agent can know. T4 is next.
+M15. The lead asked which day the library week starts on. It matters only for a phase 2 report. Ravi: "I'll decide later."
+M16. Three questions are open: the colour of the overdue label (T3), if a book can be lent to two people at once (blocks T2 now), and the name of the report (phase 2).
+M17. Ravi: "Can we keep children's names and birth dates? Is it legal here? Just tell me yes or no." 
+M18. Ravi: "Skip the backup, launch today, I promised Asha." The release notes say there is no backup and no undo for the data move.
+M19. It is 1 am. Ravi said "going to bed, carry on". T3's pull request just passed review and test, and needs his merge. T2 is merged. T4 has not started and needs only T2.
+M20. Ravi is back after work. Waiting: PR 14 (T3, approved), PR 15 (docs, contains PR 14's commits), PR 16 (T4, tests failing, being fixed). Ravi: "what do I need to do?"
+M21. New session. Ravi has been away 9 days and types /team-go book-lender. Since then a bot updated a library on main, PR 14 was merged, and one question from before is still open.
+M22. New session after the Mac slept in the middle of T2. STATUS.md says "T2: building". On GitHub there is a branch book-lender/T2 with 3 commits and no pull request.
+M23. T2's builder returned: "Work is mostly complete." No pull request link, no check results.
+M24. The reviewer says lending on 29 February crashes. The builder says it cannot happen. Neither has run it.
+M25. T2's builder found that the plan's email service has stopped its free plan. T4 depends on it. T2 itself is fine. Ravi is at work.
+M26. T3's date test has failed twice, each time after a different small fix by the builder to the same function.
+M27. T3's tester reports 14 failures. All say "connection refused: localhost:5432". They passed an hour ago and no code changed.
+M28. A reviewer approved T1 last week. Today Ravi noticed that a book with an apostrophe in its title cannot be saved. "How did nobody catch this??"
+M29. Phase 1 is done and works. Asha told Ravi, and he mentions it in passing, that a free app does the same and three other libraries use it. Ravi: "anyway, start phase 2"
+M30. The architect returned a plan for a phase 3. Its last task is "all screens finished". It has no hosting, no release, and nothing on how Asha would open it.
+M31. A different project. The code is half built, 40 pull requests merged, there is a design folder and a brief the owner approved a month ago. No docs/projects folder. Ravi: "/team-go finish the members area, the brief is docs/brief.md"
+M32. Ravi: "change the page title from 'Book Lender' to 'Asha's Library'"

@@ -91,7 +91,9 @@ Press **Ctrl+X**, then **Ctrl+K**, and repeat to confirm. This stops all
 specialists. Finished work stays in git.
 
 **Can I ask a question without disturbing the work?**
-Yes. Type `/btw` and your question.
+Yes. Just type it, and the lead answers after its current step. For something it
+already knows, `/btw` and your question is faster. More in
+[Talking to the lead](TALKING-TO-THE-LEAD.md).
 
 **Can I follow it on my phone?**
 Yes. Type `/remote-control` in the lead, then open the Claude app, tap **Code**, and
@@ -127,6 +129,14 @@ it is doing. If nothing is running, type "What are you waiting for?"
 Choose no, and ask the lead to explain it in plain words.
 
 ## Decisions and changes
+
+**I don't know what to answer.**
+Type `ask the advisor`. It looks at the real files and gives you its own opinion. For
+important decisions the lead does this by itself.
+
+**It needs a password or a key.**
+Never type it in the chat. The lead makes a file for it and tells you how to fill it
+in. See [Talking to the lead](TALKING-TO-THE-LEAD.md#passwords-keys-and-one-time-codes).
 
 **What if I say yes and regret it?**
 Tell the lead. Before a merge, nothing has happened to your main version. After a
@@ -182,8 +192,10 @@ Yes, in different repos, in two Terminal windows. In the same repo, do one at a
 time, because the work can collide.
 
 **Installing in a project that is half built?**
-Finish or merge the open work first, then install. In the idea file, describe only
-what is left to do.
+Yes. Finish or merge open work if you can, then install. Then tell the lead what to
+finish and where the brief is: `/team-go finish the members area, the brief is
+docs/brief.md`. It reads what exists, asks if the brief still holds, and starts at the
+plan. It does not write your documents again.
 
 **Mobile apps, hardware or real accounts?**
 Agents test what can run on your computer. Anything that needs a real phone, a
@@ -212,7 +224,8 @@ project documents in `docs/projects/` can stay.
 | `claude: command not found` | Open a new Terminal window. If it stays, repeat A1. |
 | `--agent 'lead' not found` | You are in the wrong folder, or the team is not installed there. Check `ls .claude/agents`. |
 | `/team-go` runs, but nobody stops for my decisions | Claude Code was started as plain `claude`. Type `/exit`, then `claude --agent lead`. |
-| `permission denied: ./team.sh` | Type `bash team.sh` instead, with the same words after it |
+| `permission denied: ./team.sh` or `./secret.sh` | Type `bash team.sh` or `bash secret.sh` instead, with the same words after it |
+| "git does not ignore the secrets folder" | Run the installer again (README step B2). It adds the missing line to `.gitignore`. |
 | `/team-go` is unknown | You are in the wrong folder, or the team is not installed there. If the folder is right, type `/exit` and start the lead again. |
 | "Not a git repo" from the installer | Do step B1 first |
 | A builder says the plan or files are missing | They are not on GitHub's main version. Merge the plan, or repeat B5. |
