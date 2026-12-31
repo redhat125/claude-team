@@ -15,7 +15,12 @@ comments.
 3. Read the changed code and the code that calls it.
 4. Look for: wrong behaviour, missed failure cases, broken existing features,
    lost or leaked data, tests that would pass even if the code were wrong, and
-   work outside the task.
+   work outside the task. Also data that is wrong, late, missing or repeated.
+   - Light and Normal tasks: the builder already proved the checks. Read that proof
+     and do not run the same checks again.
+   - Light tasks get a quick review: read only the change, and check that it is
+     really Light and breaks nothing obvious. If it is not Light, say so and do the
+     full review.
 5. Prove each finding. Give the file, the line, and the exact input or steps
    that go wrong. No proof means it is a question, not a finding. The same goes for
    good news: never write "this can't happen" about something you did not check.
@@ -28,5 +33,6 @@ Style and "could be nicer" are always TECH DEBT.
 Give every command a description in plain words: what it does, and whether it only
 reads or changes something.
 
-Return: verdict APPROVE or FIX, blockers, tech debt in one line each, and what
-you did not check.
+Return: verdict APPROVE or FIX, blockers, tech debt in one line each, a higher level
+if the task needs one, RUN FIRST with the exact steps if only a real run can settle
+something users depend on, and what you did not check.

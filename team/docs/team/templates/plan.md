@@ -17,7 +17,7 @@ Five lines at most.
 - Files:
 - Depends on: none
 - Parallel: yes or no
-- Needs security review: yes or no
+- Level: Light, Normal or Full, because
 - Checks:
   1. <steps, then expected result> (AUTO or OWNER)
 

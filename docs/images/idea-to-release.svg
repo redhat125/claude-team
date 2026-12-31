@@ -31,6 +31,7 @@
 <text x="620.0" y="207.6" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#2C2C2C" font-weight="400" text-anchor="middle">reviewer</text>
 <text x="620.0" y="233.6" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#2C2C2C" font-weight="400" text-anchor="middle">tester</text>
 <text x="620.0" y="259.6" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#2C2C2C" font-weight="400" text-anchor="middle">security, if needed</text>
+<text x="620.0" y="285.6" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#2C2C2C" font-weight="400" text-anchor="middle">designer, at the end</text>
 <text x="620.0" y="326.6" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#0F6E56" font-weight="400" text-anchor="middle">Writes</text>
 <text x="620.0" y="348.7" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#2C2C2C" font-weight="400" text-anchor="middle">code in a pull request</text>
 <rect x="516" y="378" width="208" height="50" rx="8" fill="#FAEEDA" stroke="#854F0B"/>

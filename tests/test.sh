@@ -94,6 +94,17 @@ for a in "$here"/team/.claude/agents/*.md; do
 done
 pass "map is complete"
 
+# 4c5. How much checking: one table, and the pieces that depend on it
+[ "$(grep -rl '^| Light |' "$here/team" | wc -l | tr -d ' ')" = 1 ] || fail "the level table must be in RULES.md only"
+grep -q '^| Light |' "$here/team/docs/team/RULES.md" || fail "RULES.md has no level table"
+grep -q '^- Level: ' "$here/team/docs/team/templates/plan.md" || fail "the plan has no level for a task"
+for a in reviewer tester; do
+  tr -s ' \n' ' ' < "$here/team/.claude/agents/$a.md" | grep -q 'data that is wrong, late, missing or repeated' || fail "$a.md does not look for wrong, late, missing or repeated data"
+done
+tr -s ' \n' ' ' < "$here/team/.claude/agents/tester.md" | grep -q 'A Full task, or a release: Try each check exactly as written. Then try the most likely failure.' || fail "tester.md: Full tasks and releases need every check"
+tr -s ' \n' ' ' < "$here/team/.claude/skills/team-build/SKILL.md" | grep -q 'Then ONE new reviewer checks the fix' || fail "/team-build: one new reviewer for a fix"
+pass "how much checking"
+
 # 4d. Running a deploy or publish script asks first. Reading it does not.
 # A star in a rule matches any text. A star at the end after a space may also match nothing.
 asks() {

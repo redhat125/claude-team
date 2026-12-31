@@ -24,6 +24,9 @@ Run this project: $ARGUMENTS
    is approved, draft it now using docs/team/templates/about.md. Show it with your
    next question, and save it in the next docs pull request once the owner agrees.
    Do not hold other work for it.
+   If the plan has no levels (docs/team/RULES.md), or a rule of this project asks for
+   other checks, show the owner one list: the tasks left, their level, and what would
+   change. Ask once.
 3. For each stage, read the file and follow its steps in full:
    - IDEA: .claude/skills/team-idea/SKILL.md
    - PLAN: .claude/skills/team-plan/SKILL.md

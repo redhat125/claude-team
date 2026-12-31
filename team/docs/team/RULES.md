@@ -6,11 +6,35 @@ A finding is a BLOCKER only if it:
 - leaks data or lets someone see or do what they should not
 - crashes, or stops a user finishing a main task
 - breaks something that worked before
-- tells a user something untrue that matters, or blames someone unfairly
-- fails a check written in the task
+- shows a user a wrong number, tells them something untrue that matters, or blames
+  someone unfairly. Short or uncommon still counts if it can happen in normal use
+- leaves out something the task promised, or it does not work
 
-Everything else is TECH DEBT: add it to the tech debt file named in
-CLAUDE.md, in the format that file already uses. No fix round.
+Everything else is TECH DEBT, even if a written check fails: a few cut pixels, a
+colour, spacing, unless people can't read or use it. Add it to the tech debt file
+named in CLAUDE.md, in the format that file already uses. No fix round. Small things
+are fixed together at the end of the phase. If that breaks something, undo it.
+
+## How much checking
+Every task has a level. Ask: what happens to a real person if this is wrong, and can
+it be undone? Size does not matter.
+
+| Level | When | Before the merge |
+|---|---|---|
+| Light | Only words, looks or documents, and a mistake would not mislead anyone about money, safety or their data | A quick review |
+| Normal | Everything else | A full review. The tester looks once, at the end of the phase |
+| Full | Money, login, permissions, uploads, a public API. Storing, sending, exporting or deleting personal data, or showing it to someone new. Deleting or moving any data. Hard to undo. A rule or part that other tasks will reuse (coming before them is not enough) | A full review and a test. Security too, unless reuse is the only reason |
+
+- In doubt, the higher one. Any agent can raise a level and says why. Only the owner
+  lowers one. A quiet checker is no reason to lower: the next tasks decide.
+- On Light and Normal tasks nobody repeats a proof: the builder proves the checks, the
+  others look for what was missed. On Full tasks the tester tries every check again.
+- A reviewer who needs a real run to be sure of something users depend on says RUN
+  FIRST. The tester tries only that, before the merge.
+- No phase is finished and nothing is released until the check at the end of the phase
+  passes on main. Only a phase of documents has none. What goes to users earlier is
+  tested first.
+- Whatever the levels, the designer looks once at the end at every screen that changed.
 
 ## No loops
 - At most 2 fix rounds per pull request. Then the owner decides.

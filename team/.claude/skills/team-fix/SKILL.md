@@ -13,7 +13,9 @@ Small job: $ARGUMENTS
 2. Write 1 to 3 pass/fail checks. For a bug, the first check is that the bug no
    longer happens.
 3. Send a builder. For a bug, it must reproduce the bug before fixing it.
-4. Send a NEW reviewer. Add security if it touches login, permissions,
-   payments, personal data, uploads or a public API.
-5. Maximum 2 fix rounds, blockers only.
+4. Send a NEW reviewer. What the change touches sets its level in
+   docs/team/RULES.md, however small or urgent it is. For Full, add the tester, and
+   security when the table says so.
+5. Maximum 2 fix rounds, blockers only. One new reviewer checks each fix, plus
+   whoever else found the blocker.
 6. Give the owner the 4-line report and the pull request link.

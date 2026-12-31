@@ -18,7 +18,10 @@ Find what you want on the left. Type the words in the middle.
 ![From idea to release: who works in each stage, what they write and what you decide](images/idea-to-release.svg)
 
 A small job skips most of this: `/team-fix` uses only a builder and a reviewer, and
-security when it is needed.
+the tester and security when it is needed.
+
+How much a task is checked depends on what a mistake would do to a real person: see
+[the three levels](HOW-IT-WORKS.md#how-much-is-checked).
 
 ## The same as text
 
@@ -41,7 +44,7 @@ security when it is needed.
 |---|---|---|
 | Is the idea good? | `/team-idea docs/ideas/book-lender.md` | researcher, product |
 | Make the plan | `/team-plan book-lender` | product, designer, architect, reviewer, advisor |
-| Build a phase | `/team-build book-lender phase 1` | builder, reviewer, tester, and security if needed |
+| Build a phase | `/team-build book-lender phase 1` | builder, reviewer, tester, and security and designer if needed |
 | Give it to users | `/team-release book-lender` | tester, security |
 | Finish a phase | `/team-close book-lender` | lead |
 
