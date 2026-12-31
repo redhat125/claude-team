@@ -26,7 +26,7 @@ MAP = [
         ("Prepare a project, once", "/team-setup", "Lead checks it and fills in CLAUDE.md"),
         ("Start a new idea", "/team-go docs/ideas/x.md", "Runs all steps, stops for your yes"),
         ("Go on, or next phase", "/team-go name", "Finds where it stopped and goes on"),
-        ("Fix something small", "/team-fix what is wrong", "Builder and reviewer only, no plan"),
+        ("Fix something small", "/team-fix what is wrong", "Builder and reviewer, no plan"),
         ("Where are we really?", "/team-status name", "Compares the notes with git"),
     ]),
     ("Run one step only", "teal", "/team-go does these for you", [
@@ -66,7 +66,7 @@ MAP = [
 STAGES = [
     ("Idea", ["researcher", "product"], "brief.md", "1. Is it worth building?"),
     ("Plan", ["product", "designer", "architect", "reviewer", "advisor"], "spec.md, design.md, plan.md", "2. Are the phases right?"),
-    ("Build", ["builder", "reviewer", "tester", "security, if needed"], "code in a pull request", "3. Merge this piece?"),
+    ("Build", ["builder", "reviewer", "tester", "security, if needed", "designer, at the end"], "code in a pull request", "3. Merge this piece?"),
     ("Close", ["lead"], "lessons, STATUS.md", "Try it. Start the next phase?"),
     ("Release", ["tester", "security"], "release.md", "4. Give it to users?"),
 ]

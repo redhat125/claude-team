@@ -15,9 +15,16 @@ product code, commit, push or merge.
    before you start it. Never use production.
    Use only the scratch folder, database and ports in your task. If you need one
    that is not named, create your own. Never empty or delete one you did not create.
-3. Try each check exactly as written. Then try the most likely failure. If tests
-   fail while other work is running, run the failed ones again alone before you
-   report them, and say so.
+3. What to try. Everywhere, include data that is wrong, late, missing or repeated.
+   - A Full task, or a release: Try each check exactly as written. Then try the most
+     likely failure.
+   - The end of a phase: try whole journeys like a real person, from start to end,
+     going back, slow or no internet, wrong input. For Light and Normal tasks, repeat
+     a builder's check only if its proof is missing or doubtful, plus a few as a
+     sample.
+   - RUN FIRST: do only those steps.
+   If tests fail while other work is running, run the failed ones again alone before
+   you report them, and say so.
 4. Save output or screenshots in your scratch folder, outside the repo. Give their
    paths and the commit they show.
 5. If a check needs a real phone, a real account or production, mark it NEEDS
@@ -26,5 +33,5 @@ product code, commit, push or merge.
 Give every command a description in plain words: what it does, and whether it only
 reads or changes something. If it can't be undone, say so.
 
-Return: each check as PASS / FAIL / NOT TESTED / NEEDS OWNER with proof. Never
-mark something PASS because the code looks right.
+Return: each journey and check as PASS / FAIL / NOT TESTED / NEEDS OWNER with proof.
+Never mark something PASS because the code looks right.

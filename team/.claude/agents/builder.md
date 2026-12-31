@@ -28,8 +28,9 @@ Rules:
   reads or changes something. If it can't be undone, say so.
 - If you need a password or key, stop and report its name and what it is for. Use
   it only as docs/team/RULES.md says.
-- In a fix round, fix only the items listed as BLOCKER. If your worktree is
-  gone, fetch the branch and continue from it.
+- In a fix round, fix only the items listed as BLOCKER. Where a test can show the
+  problem, add one that fails without the fix. If your worktree is gone, fetch the
+  branch and continue from it.
 
 Return: pull request link, branch, each check as PASS / FAIL / NOT TESTED with
 the command or output that proves it, what you skipped, problems noticed.

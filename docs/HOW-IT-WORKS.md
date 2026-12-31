@@ -12,7 +12,7 @@ flowchart TD
     C --> D[Spec, design, plan]
     D --> E{{2. You approve the plan}}
     E --> F[Builder makes one task]
-    F --> G[Reviewer and tester check it]
+    F --> G[It is checked, by its level]
     G -- blockers, 2 rounds at most --> F
     G --> H{{3. You merge it}}
     H -- next task --> F
@@ -59,8 +59,30 @@ steps for a small job, disagree with you, or tell you that something is not wort
 building. Three things never bend: your decisions, a review by someone who did not
 build it, and proof.
 
-It was tested on [40 everyday situations](../tests/situations/moments.md), such as
+It was tested on [49 everyday situations](../tests/situations/moments.md), such as
 you changing your mind, going to bed, or asking for something risky.
+
+## How much is checked
+
+Checking everything the same way made small changes slow. So each task has a level. The
+question is: what happens to a real person if this is wrong, and can it be undone?
+
+| Level | Examples | Before you merge |
+|---|---|---|
+| Light | A colour, spacing, a spelling mistake, documents | A quick review |
+| Normal | Most features | A full review |
+| Full | Payments, login, personal data, deleting data, a rule that other tasks use | A full review and a test, and security when needed |
+
+- You see every level when you approve the plan. Any agent can raise one. Only you can
+  lower one.
+- At the end of the phase, the tester tries everything together, and the designer looks
+  at every screen that changed. Nothing is released before that passes.
+- **The price:** a problem in a Normal task may be found at the end of the phase, and
+  not the same day.
+- The lead notes how long building, checking and waiting for you took. If checking takes
+  over twice the building on two Normal tasks in a row, it tells you.
+
+The exact rule is in `docs/team/RULES.md`, under "How much checking".
 
 ## The files
 
@@ -141,7 +163,7 @@ and ports, and at most 2 heavy test runs go at once.
 | Using a password or key shows you the command first | Enforced by `settings.json`, when it is used through `secret.sh` |
 | The advisor cannot edit files with the edit tools | Enforced. It can run commands, and is told to only read. |
 | Specialists cannot start other agents | Enforced |
-| Only two fix rounds, proof for every pass, staying on plan | Instruction. Usually followed, not guaranteed. |
+| Only two fix rounds, the level of each task, proof for every pass, staying on plan | Instruction. Usually followed, not guaranteed. |
 
 Because some of it is only instruction, the four decisions are yours.
 `/team-status` compares what was said with what is really in git.

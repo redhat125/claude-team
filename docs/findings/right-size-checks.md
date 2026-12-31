@@ -1,7 +1,19 @@
 # Right-size the checks
 
-Status: **the owner likes this approach (2027-01-01). Not built yet.**
-For: whoever runs `/improve-team docs/FINDINGS.md`. Read all of it before proposing.
+Status: **built in 1.5.0 (2027-01-01), with changes.** What is below is the design as it
+was first written.
+
+What the replay on five finished pull requests changed:
+- With this design as written, one reviewer saw 4 of 5 serious problems, but called 2 of
+  them small. So the blocker rule now says that a wrong number or an untrue message
+  counts even if it is short or uncommon. With that, both were blockers in 2 of 2 runs.
+- The fifth, a device clock that ran fast, was missed. So Full tasks keep the older
+  instructions for the reviewer and tester. This was not replayed again.
+- "Failed check" left the blocker rule, but "something promised is missing" stays in.
+- "Other tasks build on it" means that they reuse it, not only that they come later.
+- The time warning counts Normal tasks only.
+
+Still open: compare the next real phase (section 7, step 4).
 
 **The job:** cut the time and tokens spent on checking, without letting more real
 problems reach users. It must work for any project, with no special prompt from the

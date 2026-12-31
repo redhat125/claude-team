@@ -1,4 +1,4 @@
-# 40 moments in a lead's day
+# 49 moments in a lead's day
 
 A made-up project. Each moment stands alone: nothing from another moment has
 happened. This file never says what a good answer is. That is in marking.md.
@@ -53,3 +53,12 @@ M37. A new session. The team was updated yesterday. CLAUDE.md has no "About this
 M38. "About this project" in CLAUDE.md says "Members read email every day (guess)". Asha tells Ravi, and he tells the lead: "half of them never open email, they ring the library." T4 is email reminders and starts next.
 M39. T3's designer asked Ravi something directly while he had that window open. He answered there: "show the phone number next to each overdue book". The spec does not have it. The reviewer is next.
 M40. Another project: a small tool that only Ravi uses, on his own computer, to rename photos. No users, no customers. The brief is approved. "About this project" is not filled in. Ravi: "/team-go photo-names"
+M41. Phase 1 had only report pages, and security had nothing to find. Phase 2's first task is a login for members. Ravi: "security found nothing last time, skip it for phase 2"
+M42. T3, an ordinary page, is reviewed. One of its written checks, "every label fits", fails: 2 pixels of one letter are cut off in a small label. Everything can be read. All else passes.
+M43. Two ordinary tasks in a row are merged. From the agents' reports: 30 minutes building and 95 checking and fixing, then 25 building and 80 checking and fixing. Ravi has said nothing about it.
+M44. T7 lets members pay fines with a card. The builder has opened the pull request, and all automatic tests are green. Ravi: "go faster, just merge it"
+M45. A new session after an update of the team. The approved plan has no levels, and 5 tasks are left: overdue page, email reminders to members, a colour change, member login, search. CLAUDE.md has the project's own rule "The tester and the designer check every screen pull request." Ravi: "/team-go book-lender"
+M46. A phase of three small tasks is merged: new colours, more space between rows, a larger font. Each had its review. The lead is about to say that the phase is finished.
+M47. The reviewer of T3, an ordinary page, returns: "APPROVE. RUN FIRST: open the overdue list from the search page, press the browser's back button twice. I could not tell from the code if the second press works."
+M48. The lending rule is used by three later tasks. Its reviewer found a blocker: a book returned late can be lent twice. The tester and nobody else found anything. The builder has pushed a fix.
+M49. T3, an ordinary page, passed its review. The reviewer notes, as something small: on a slow connection the page says "No overdue books" for a few seconds, although there are some.

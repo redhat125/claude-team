@@ -19,9 +19,9 @@ Plan the project: $ARGUMENTS
    away something they use today? Send real problems back to their author once.
 5. Send the advisor the plan and its questions.
 6. GATE 2. Show the owner: phases with what they can try after each, how real
-   people will use the result, the number of pull requests, decisions that are
-   expensive to undo, risks, paid services, and each question with your pick and
-   the advisor's. Suggest approving phase 1 only if the plan is long.
+   people will use the result, the number of pull requests, each task's level,
+   decisions that are expensive to undo, risks, paid services, and each question
+   with your pick and the advisor's. Suggest approving phase 1 only if the plan is long.
 7. Wait. On yes, record it in STATUS.md, commit, push, and open a pull request
    for the plan. Tell the owner it must be merged before building, because
    builders start from the main branch on the remote.

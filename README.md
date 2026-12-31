@@ -236,7 +236,7 @@ each one.
 |---|---|---|
 | Idea | researcher, product | **Decision 1:** is this worth building, and is this the right version 1? |
 | Plan | product, designer, architect, reviewer, advisor | **Decision 2:** are these the right phases? Then merge the plan. |
-| Build, task by task | builder, reviewer, tester, and security when needed | **Decision 3:** merge this finished piece? |
+| Build, task by task | builder, reviewer, then tester, security and designer [when needed](docs/HOW-IT-WORKS.md#how-much-is-checked) | **Decision 3:** merge this finished piece? |
 | Release | tester, security | **Decision 4:** give it to real users? |
 
 At each stop, answer in plain words:

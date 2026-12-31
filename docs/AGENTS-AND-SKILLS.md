@@ -43,8 +43,8 @@ You talk only to the lead. It starts the other nine when they are needed.
 
 **designer**, decides what people see
 
-- **Works when:** in planning, if there are screens. Again after building, to compare
-  the real screen with the design.
+- **Works when:** in planning, if there are screens. Again at the end of a phase, to
+  compare every changed screen with the design, once.
 - **Gets:** the spec and the page about your users
 - **Does:** the steps, the screens, the exact words, and what shows when something is
   empty, loading or broken
@@ -55,8 +55,8 @@ You talk only to the lead. It starts the other nine when they are needed.
 
 - **Works when:** in planning, after the design
 - **Gets:** the spec, the design and the real code
-- **Does:** chooses the approach, splits the work into phases and small tasks, and puts
-  the riskiest part first
+- **Does:** chooses the approach, splits the work into phases and small tasks, gives
+  each a level (how much it is checked), and puts the riskiest part first
 - **Gives back:** `plan.md` and the top 3 risks
 - **May not:** change code
 - **Model:** Opus
@@ -82,16 +82,17 @@ None of these three wrote the code, and none of them may change it.
 - **Works when:** for every pull request, a new one each time. It also checks the plan.
 - **Gets:** the task, the plan and the pull request
 - **Does:** looks for wrong behaviour, missed cases, lost or leaked data, and tests that
-  prove nothing
+  prove nothing. A quick look for Light tasks. If only a real run can settle something,
+  it asks for that run before the merge.
 - **Gives back:** APPROVE or FIX, with file, line and steps for each problem
 - **Model:** Opus
 
 **tester**, uses it like a real person
 
-- **Works when:** for every task, at the end of a phase, and before a release
+- **Works when:** for every Full task, at the end of a phase, and before a release
 - **Gets:** the checks and the pull request
 - **Does:** starts the app with made-up data, tries every check, then the most likely
-  failure
+  failure. At the end of a phase it tries whole journeys, like a real person.
 - **Gives back:** PASS, FAIL, NOT TESTED or NEEDS OWNER, with proof
 - **Model:** Sonnet
 
@@ -139,7 +140,7 @@ Type these to the lead. `name` is your project's short name, such as `book-lende
 **`/team-fix what is wrong`**, a bug or a small change. No brief and no plan.
 
 1. Writes 1 to 3 checks. For a bug, the first is that it is gone.
-2. Sends a builder, then a new reviewer, and security if needed
+2. Sends a builder, then a new reviewer, and the tester and security if needed
 3. Gives you the pull request to merge
 4. Stops and says so if the job is bigger than it looked
 
@@ -168,14 +169,17 @@ You can also run one of them alone.
 **`/team-build name phase 1`**, builds one phase
 
 1. Shows you new words for users once, in one list
-2. For each task: builder, then reviewer and tester, and security if needed
+2. For each task: builder, then reviewer. For Full tasks also the tester, and security
+   when needed. See [the three levels](HOW-IT-WORKS.md#how-much-is-checked).
 3. At most 2 rounds of fixes. After that, you decide.
 4. **Your decision 3:** merge each pull request
-5. The tester checks the whole phase, and you get steps to try it
+5. The tester tries the whole phase, the designer looks at every changed screen, and
+   you get steps to try it
 
 **`/team-close name`**, finishes a phase
 
-1. Lists what went wrong, and suggests lessons for `CLAUDE.md`
+1. Lists what went wrong, suggests lessons for `CLAUDE.md`, and shows the time spent
+   building, checking and waiting for you
 2. Sorts the tech debt, and offers to clean up
 3. Asks for your yes, then tells you how to start the next phase
 

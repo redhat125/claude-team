@@ -65,13 +65,16 @@ The message is short, and mostly says what to read. A made-up example:
 
 1. **Lead** reads the task in `plan.md` and starts a **builder**.
 2. **Builder** writes tests and code, opens a pull request and reports the proof.
-3. **Lead** starts a **new reviewer** and a **tester**. They do not see the builder's
-   thoughts, only the task and the result.
+3. **Lead** starts a **new reviewer**. For a Full task also a **tester**, and often
+   **security**. They do not see the builder's thoughts, only the task and the result.
+   See [the three levels](HOW-IT-WORKS.md#how-much-is-checked).
 4. **Reviewer** reports a blocker. **Lead** sends only that to the **same builder**.
-5. **Builder** fixes it. A **new reviewer** and the **tester** check the fix. After 2
-   rounds it comes to you.
+5. **Builder** fixes it. One **new reviewer** checks the fix, plus whoever else found
+   the problem. After 2 rounds it comes to you.
 6. **Lead** asks you to merge, with proof. **You** say yes.
-7. **Lead** writes the result in `STATUS.md` and takes the next task.
+7. **Lead** writes the result and the minutes in `STATUS.md` and takes the next task.
+8. When all tasks of the phase are merged, the **tester** tries everything together and
+   the **designer** looks at every screen that changed.
 
 ## Who decides
 

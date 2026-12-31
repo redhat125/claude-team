@@ -9,6 +9,8 @@ Close out: $ARGUMENTS
 
 1. Do the checks from /team-status.
 2. List what went wrong: bugs found late, wrong assumptions, extra fix rounds.
+   Show the minutes building, checking and fixing, and waiting for the owner, and
+   the serious problems each checker found.
 3. For each one that could happen again, propose ONE line for CLAUDE.md. Merge
    with an existing rule if there is one. Keep team lessons to 20 lines.
    Did real use show something about the users that "About this project" gets wrong

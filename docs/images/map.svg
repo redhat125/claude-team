@@ -32,7 +32,7 @@
 <text x="514" y="258.6" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#2C2C2C" font-weight="400" text-anchor="start">Fix something small</text>
 <rect x="702" y="238" width="226" height="30" rx="8" fill="#EEEDFE" stroke="#534AB7"/>
 <text x="815" y="257.7" font-family="ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13.5" fill="#3C3489" font-weight="600" text-anchor="middle">/team-fix what is wrong</text>
-<text x="942" y="258.2" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#444444" font-weight="400" text-anchor="start">Builder and reviewer only, no plan</text>
+<text x="942" y="258.2" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#444444" font-weight="400" text-anchor="start">Builder and reviewer, no plan</text>
 <path d="M472 215 C 494 215, 484 291, 506 291" fill="none" stroke="#534AB7" stroke-width="1.2"/>
 <text x="514" y="296.6" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#2C2C2C" font-weight="400" text-anchor="start">Where are we really?</text>
 <rect x="702" y="276" width="226" height="30" rx="8" fill="#EEEDFE" stroke="#534AB7"/>

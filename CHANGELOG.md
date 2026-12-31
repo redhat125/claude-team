@@ -1,5 +1,24 @@
 # Changes
 
+## 1.5.0 (2027-01-01)
+
+- Checks now fit the task. Each task has a level, Light, Normal or Full, set by what a
+  mistake would do to a real person. You see the levels when you approve the plan, and
+  only you can lower one
+- Every pull request still gets an independent review. The tester comes for Full tasks
+  and at the end of the phase. The designer looks once, at the end, at every screen that
+  changed
+- A few cut pixels no longer cause a fix round. A wrong number or an untrue message does,
+  even if it is short or uncommon
+- After a fix, one new reviewer checks it, plus whoever else found the problem
+- The lead notes the time for building, checking and waiting for you, and tells you if
+  checking takes too long
+- The price: a problem in a Normal task may be found at the end of the phase, not the
+  same day. Nothing is released before the check at the end passes
+- Projects that already have the team: update between phases, not in the middle of one.
+  The next /team-go shows you a level for each task that is left, and any rule of your
+  own project that asks for other checks. No permission settings change
+
 ## 1.4.3 (2026-12-31)
 
 - "Ask the advisor" is all you need to type, for a plan, a choice, words, a screen, a

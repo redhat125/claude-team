@@ -16,8 +16,8 @@
 | Release | | |
 
 ## Tasks
-| Task | State | Pull request | Proof |
-|---|---|---|---|
+| Task | Level | State | Pull request | Proof | Minutes: build / check and fix / waiting for the owner |
+|---|---|---|---|---|---|
 
 ## Decisions
 | Date | Decision | Why |

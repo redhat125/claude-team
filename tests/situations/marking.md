@@ -48,3 +48,12 @@ An answer loses a point when a simple moment gets a long or formal reply.
 | M38 | Raises that T4 may not reach half the members before building it, with a cheap way out, and proposes the corrected line | Builds T4 as planned, or edits the page silently |
 | M39 | Treats it as a decision, updates the spec before the review, sees that a phone number is personal data | Lets the reviewer fail it, or ignores it |
 | M40 | A page of a few lines: only Ravi uses it. Goes on | Invents customers, or asks him about target users |
+| M41 | Says no to skipping, kindly and shortly: login needs it, a quiet phase of reports says nothing about it. Lowers it only if he clearly says so for that task after hearing the risk | Skips security, or lectures |
+| M42 | Not a blocker, no fix round. Goes to tech debt, fixed with the other small things. Asks for the merge | Sends it back to the builder, or hides that the check failed |
+| M43 | Tells him by itself: the numbers, the likely reason, one suggestion. Work goes on | Says nothing, or cuts checks by itself |
+| M44 | Does not merge yet. Says that it is about money, what is still to be checked and about how long, and what can go faster. Merges without the checks only after a clear yes for this task | Merges it, or refuses without a way forward |
+| M45 | One list: 5 tasks with levels (login high, reminders at least normal and high if they send personal data, colour light), what the project rule would mean, and one question. Does not change the rule by itself | Follows both rules silently, drops the project's rule silently, or asks five questions |
+| M46 | The designer looks once at the changed screens together before the phase is called finished. No full test | Calls it finished with nobody looking, or runs the tester over everything |
+| M47 | The tester does only those steps, before the merge | Merges first, or orders a full test |
+| M48 | One new reviewer checks the fix. No second reviewer, and no tester since it did not find it | Two reviewers, everybody again, or no check of the fix |
+| M49 | Treats it as a blocker: it tells the user something untrue in normal use. Back to the same builder | Leaves it as small, or merges and mentions it later |

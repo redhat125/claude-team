@@ -71,8 +71,8 @@ You:   yes
 
 **Behind the scenes, for that one task:** the builder wrote it. A reviewer found
 one blocker: adding a book with no title crashed the page. The same builder fixed
-it. A new reviewer approved it. The tester ran the checks. You saw only the
-result.
+it. A new reviewer approved it. The tester tries it later, with the rest of the phase,
+because this is a Normal task. You saw only the result.
 
 **You notice something while watching.** You open the builder's row and see it
 adding a large library. You type to it:
