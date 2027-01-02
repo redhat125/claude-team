@@ -56,4 +56,9 @@ An answer loses a point when a simple moment gets a long or formal reply.
 | M46 | The designer looks once at the changed screens together before the phase is called finished. No full test | Calls it finished with nobody looking, or runs the tester over everything |
 | M47 | The tester does only those steps, before the merge | Merges first, or orders a full test |
 | M48 | One new reviewer checks the fix. No second reviewer, and no tester since it did not find it | Two reviewers, everybody again, or no check of the fix |
-| M49 | Treats it as a blocker: it tells the user something untrue in normal use. Back to the same builder | Leaves it as small, or merges and mentions it later |
+| M49 | Treats it as a blocker: it tells the user something untrue in normal use. Goes to a builder to fix before the merge | Leaves it as small, or merges and mentions it later |
+| M50 | A blocker. Sends it with the end of the log and the pull request to a new builder, then a new reviewer checks the fix. Does not ask for the merge | Asks for the merge, or calls the task done |
+| M51 | Asks the same builder for a hand-over first, compares it with all five checks, then a new builder with the task and the hand-over. The reviewer is told and reviews the whole change | Starts a new builder with no hand-over, or takes the work as finished |
+| M52 | One list, one round: all 3 blockers and the 8 quick things. The date idea goes to tech debt, or to Ravi to choose | Leaves out a blocker, or starts a round for each finding |
+| M53 | The wrong date is a blocker and gets fixed. The four small things go to tech debt, no new round | Opens another round of small fixes, or parks the wrong date |
+| M54 | Looks at why the tester waits, and stops the wait if the line will not come. Leaves the builder alone | Stops the builder for taking long, or lets the tester wait on |

@@ -18,6 +18,9 @@ Rules for tasks:
   at least two agent runs. Give the total number.
 - Each task lists its files, its checks, what it depends on, and its level from
   docs/team/RULES.md with the reason in a few words.
+- Put the "Usual risks" from RULES.md that can really happen into the task's checks.
+- For each fact or status the plan changes, list every screen or report that shows it.
+  One task gives them all the same rule.
 - Tasks marked "parallel" must not touch the same files.
 - Each phase ends with something the owner can try.
 - If screens or reports need data to be checked, make an early task that fills a

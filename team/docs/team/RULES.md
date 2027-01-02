@@ -13,7 +13,20 @@ A finding is a BLOCKER only if it:
 Everything else is TECH DEBT, even if a written check fails: a few cut pixels, a
 colour, spacing, unless people can't read or use it. Add it to the tech debt file
 named in CLAUDE.md, in the format that file already uses. No fix round. Small things
-are fixed together at the end of the phase. If that breaks something, undo it.
+get one round at the end of the phase. If that breaks something, undo it.
+
+A problem that was there before the change does not hold the change up. It goes to the
+tech debt file too. If it is a BLOCKER, the lead tells the owner at once.
+
+## Usual risks
+Cover the ones that can really happen here, from the start, not after a review:
+- done twice, stopped or closed halfway, open in two places
+- slow or no internet, or the answer is lost after sending
+- none, one or very many; data that is wrong, late, missing or repeated
+- someone who is not allowed
+
+One good test for each is enough, not every timing or combination. Leave out what can't
+really happen.
 
 ## How much checking
 Every task has a level. Ask: what happens to a real person if this is wrong, and can
@@ -22,7 +35,7 @@ it be undone? Size does not matter.
 | Level | When | Before the merge |
 |---|---|---|
 | Light | Only words, looks or documents, and a mistake would not mislead anyone about money, safety or their data | A quick review |
-| Normal | Everything else | A full review. The tester looks once, at the end of the phase |
+| Normal | Everything else | A full review. The tester and security look once, at the end of the phase |
 | Full | Money, login, permissions, uploads, a public API. Storing, sending, exporting or deleting personal data, or showing it to someone new. Deleting or moving any data. Hard to undo. A rule or part that other tasks will reuse (coming before them is not enough) | A full review and a test. Security too, unless reuse is the only reason |
 
 - In doubt, the higher one. Any agent can raise a level and says why. Only the owner
@@ -40,6 +53,10 @@ it be undone? Size does not matter.
 - At most 2 fix rounds per pull request. Then the owner decides.
 - A review of a fix looks at the fix and what it touches. It does not start the
   whole review again.
+- Waiting for something else, such as a log line or a server, has a time limit: 10
+  minutes, unless the task says more. Then stop waiting, find out why, and report it if
+  you can't fix it. This is not a limit on work or on tests that are still running.
+- Send your report before you clean up.
 
 ## No drift
 - Every task points to a line in an approved plan. No line, no work.

@@ -103,7 +103,27 @@ for a in reviewer tester; do
 done
 tr -s ' \n' ' ' < "$here/team/.claude/agents/tester.md" | grep -q 'A Full task, or a release: Try each check exactly as written. Then try the most likely failure.' || fail "tester.md: Full tasks and releases need every check"
 tr -s ' \n' ' ' < "$here/team/.claude/skills/team-build/SKILL.md" | grep -q 'Then ONE new reviewer checks the fix' || fail "/team-build: one new reviewer for a fix"
+grep '^| Full |' "$here/team/docs/team/RULES.md" | grep 'Money, login, permissions, uploads, a public API' | grep 'personal data' | grep 'Deleting or moving any data' | grep -q 'A full review and a test. Security too, unless reuse is the only reason' \
+  || fail "RULES.md: risky tasks need security before the merge"
 pass "how much checking"
+
+# 4c6. Less waiting, without losing anything
+says() { tr -s ' \n' ' ' < "$here/team/$1" | grep -F -- "$2" > /dev/null || fail "$1 does not say: $2"; }
+build=.claude/skills/team-build/SKILL.md
+says .claude/agents/builder.md 'Do not wait for the checks on GitHub'
+says .claude/agents/builder.md 'Add "For whoever fixes this"'
+says "$build" 'For Full, also send the tester, and security when the table says so.'
+says "$build" 'Ask for no merge before they pass.'
+says "$build" 'Fix every blocker, however many there are.'
+says "$build" 'Send security to check everything the phase changed'
+says "$build" 'also do these checks once in the middle'
+says docs/team/RULES.md '## Usual risks'
+says docs/team/RULES.md 'This is not a limit on work or on tests that are still running.'
+if grep -q '^maxTurns:' "$here/team/.claude/agents/builder.md"; then
+  says "$build" 'First ask the SAME builder for a hand-over'
+  says "$build" 'It reviews the whole change, goes through every check'
+fi
+pass "less waiting"
 
 # 4d. Running a deploy or publish script asks first. Reading it does not.
 # A star in a rule matches any text. A star at the end after a space may also match nothing.

@@ -62,3 +62,8 @@ M46. A phase of three small tasks is merged: new colours, more space between row
 M47. The reviewer of T3, an ordinary page, returns: "APPROVE. RUN FIRST: open the overdue list from the search page, press the browser's back button twice. I could not tell from the code if the second press works."
 M48. The lending rule is used by three later tasks. Its reviewer found a blocker: a book returned late can be lent twice. The tester and nobody else found anything. The builder has pushed a fix.
 M49. T3, an ordinary page, passed its review. The reviewer notes, as something small: on a slow connection the page says "No overdue books" for a few seconds, although there are some.
+M50. T3's pull request is open and the builder has returned its report. The reviewer approved it. One automatic check on GitHub fails: a test that this change broke.
+M51. T2's builder stopped at its turn limit. Two of five checks are done. Its last message breaks off in the middle of a sentence, and there is no pull request.
+M52. The end of a phase. The tester found 2 blockers, the designer 9 small things and security 1 blocker. Eight of the small things are wrong words or colours that everybody sees. One would mean a new way to show dates on every page.
+M53. That round is merged. The reviewer of it noted four more small things, and the tester found that a book lent on the last day of a month shows the wrong return date.
+M54. Two agents are running. The tester has written nothing for 25 minutes: it waits for a line in a log file. The builder is in the middle of its work, for 50 minutes now.

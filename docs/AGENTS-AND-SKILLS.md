@@ -65,12 +65,13 @@ You talk only to the lead. It starts the other nine when they are needed.
 
 **builder**, builds one task
 
-- **Works when:** in every build task, and for its own fixes
+- **Works when:** in every build task, and for every round of fixes. A new one each time.
 - **Gets:** one task, its checks and the files to read
 - **Does:** writes tests and code in its own copy of the project, runs them, opens a
   pull request
-- **Gives back:** the link, and proof for each check
-- **May not:** merge, push to main, do extra work, or start other agents
+- **Gives back:** the link, proof for each check, and short notes for whoever fixes it
+- **May not:** merge, push to main, do extra work, or start other agents. Stops after 120
+  steps.
 - **Model:** Sonnet
 
 ### Checking the code
@@ -99,8 +100,8 @@ None of these three wrote the code, and none of them may change it.
 **security**, looks for ways to misuse it
 
 - **Works when:** a change touches login, permissions, payments, personal data, uploads,
-  secrets or a public API. Always before a release.
-- **Gets:** the pull request
+  secrets or a public API. Once for everything a phase changed. Always before a release.
+- **Gets:** the pull request, or the whole phase
 - **Does:** checks if someone can see another person's data, get in without permission,
   or find a secret in the code
 - **Gives back:** APPROVE or FIX, with what could happen
@@ -171,10 +172,11 @@ You can also run one of them alone.
 1. Shows you new words for users once, in one list
 2. For each task: builder, then reviewer. For Full tasks also the tester, and security
    when needed. See [the three levels](HOW-IT-WORKS.md#how-much-is-checked).
-3. At most 2 rounds of fixes. After that, you decide.
+3. At most 2 rounds of fixes, each by a new builder. After that, you decide.
 4. **Your decision 3:** merge each pull request
 5. The tester tries the whole phase, the designer looks at every changed screen, and
-   you get steps to try it
+   security checks everything that changed
+6. One round of fixes, then you get steps to try it
 
 **`/team-close name`**, finishes a phase
 
