@@ -44,7 +44,10 @@ picture.
 
 **How long does each one live?**
 
-- A new builder for every task. The same builder returns only to fix its own work.
+- A new builder for every task and for every round of fixes. The first builder leaves
+  notes in the pull request, and comes back only if those are not enough.
+- A builder stops after 120 steps. If work is left, it writes a hand-over, a new builder
+  continues, and the reviewer checks the whole change.
 - A new reviewer for every review, so it has no earlier opinion to defend.
 - The lead lives for one phase. You then start a fresh one.
 
@@ -59,8 +62,9 @@ steps for a small job, disagree with you, or tell you that something is not wort
 building. Three things never bend: your decisions, a review by someone who did not
 build it, and proof.
 
-It was tested on [49 everyday situations](../tests/situations/moments.md), such as
-you changing your mind, going to bed, or asking for something risky.
+Versions up to 1.5.0 were tested on [49 everyday situations](../tests/situations/moments.md),
+such as you changing your mind, going to bed, or asking for something risky. Five more
+are written for 1.6.0 and not run yet.
 
 ## How much is checked
 
@@ -75,8 +79,12 @@ question is: what happens to a real person if this is wrong, and can it be undon
 
 - You see every level when you approve the plan. Any agent can raise one. Only you can
   lower one.
-- At the end of the phase, the tester tries everything together, and the designer looks
-  at every screen that changed. Nothing is released before that passes.
+- At the end of the phase, the tester tries everything together, the designer looks at
+  every screen that changed, and security checks the whole phase. Nothing is released
+  before that passes.
+- After those checks there is one round of fixes: every serious problem, and the small
+  ones that most users would notice and that are quick and safe to fix. The rest goes to
+  the tech debt file, so you can see it.
 - **The price:** a problem in a Normal task may be found at the end of the phase, and
   not the same day.
 - The lead notes how long building, checking and waiting for you took. If checking takes

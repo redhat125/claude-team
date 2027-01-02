@@ -57,7 +57,8 @@ The message is short, and mostly says what to read. A made-up example:
 | Lead | New agent | The message it writes when it starts the agent |
 | Agent | Lead | One report at the end. Not everything it did. |
 | Agent | Agent | Never directly. The reviewer tells the lead about a bug, and the lead tells the builder. |
-| Lead | Same builder again | A new message. The builder still knows its earlier work. |
+| Builder | Whoever fixes it later | Five lines in the pull request: why it is built this way, what failed, what breaks easily |
+| Lead | Same builder again | A new message. Only when those notes are not enough, or for a hand-over. |
 | Agent | You | Never directly, except to ask permission for a command. Its questions go to the lead under "QUESTIONS FOR OWNER". |
 | One session | The next | Only files: `STATUS.md`, `plan.md`, `CLAUDE.md` and the code |
 
@@ -68,13 +69,15 @@ The message is short, and mostly says what to read. A made-up example:
 3. **Lead** starts a **new reviewer**. For a Full task also a **tester**, and often
    **security**. They do not see the builder's thoughts, only the task and the result.
    See [the three levels](HOW-IT-WORKS.md#how-much-is-checked).
-4. **Reviewer** reports a blocker. **Lead** sends only that to the **same builder**.
-5. **Builder** fixes it. One **new reviewer** checks the fix, plus whoever else found
+4. **Reviewer** reports a blocker. **Lead** sends only that, with the task and the pull
+   request, to a **new builder**. The first one would have to load its whole history again.
+5. That **builder** fixes it. One **new reviewer** checks the fix, plus whoever else found
    the problem. After 2 rounds it comes to you.
 6. **Lead** asks you to merge, with proof. **You** say yes.
 7. **Lead** writes the result and the minutes in `STATUS.md` and takes the next task.
-8. When all tasks of the phase are merged, the **tester** tries everything together and
-   the **designer** looks at every screen that changed.
+8. When all tasks of the phase are merged, the **tester** tries everything together, the
+   **designer** looks at every screen that changed, and **security** checks the whole
+   phase. Only then is anything fixed, in one round.
 
 ## Who decides
 

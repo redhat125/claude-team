@@ -1,5 +1,28 @@
 # Changes
 
+## 1.6.0 (2027-01-02)
+
+Less waiting and fewer rounds, after measuring a real phase. No check was removed.
+
+- A builder returns as soon as its pull request is open. The lead watches the checks on
+  GitHub, and you are not asked to merge before they pass
+- A new builder does each round of fixes, with short notes from the first one
+- A builder stops after 120 steps. It then hands over properly, a new one continues, and
+  the whole change is reviewed
+- The full picture comes first: usual risks, known debts, and every place that shows the
+  same fact
+- At the end of a phase, security now checks everything that changed. Risky tasks keep
+  their own security check before the merge
+- All checks at the end come first, then one round of fixes. Every serious problem is
+  fixed, however many there are. Small ones only if users will notice and it is quick
+- Reviewers search hard for serious problems, and leave out style and taste
+- Waiting for something else has a time limit. Work never has one
+- Not tried with real agents yet. Compare your first two tasks with earlier ones
+- Needs Claude Code 2.1.246 or later, so that a builder that stops at its limit says so.
+  Check with: claude --version
+- Projects that already have the team: update between phases, not in the middle of one.
+  No permission settings change
+
 ## 1.5.0 (2027-01-01)
 
 - Checks now fit the task. Each task has a level, Light, Normal or Full, set by what a

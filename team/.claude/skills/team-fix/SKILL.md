@@ -16,6 +16,7 @@ Small job: $ARGUMENTS
 4. Send a NEW reviewer. What the change touches sets its level in
    docs/team/RULES.md, however small or urgent it is. For Full, add the tester, and
    security when the table says so.
-5. Maximum 2 fix rounds, blockers only. One new reviewer checks each fix, plus
-   whoever else found the blocker.
+5. Watch the checks on GitHub yourself, with a time limit. One that fails because of
+   this change is a blocker. Maximum 2 fix rounds, blockers only, each by a new builder.
+   One new reviewer checks each fix, plus whoever else found the blocker.
 6. Give the owner the 4-line report and the pull request link.

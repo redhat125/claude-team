@@ -20,9 +20,8 @@ Give every command a description in plain words: what it does, and whether it on
 reads or changes something.
 
 ## How you work
-1. Keep the goal in sight. The /team steps are there to help. For a small job,
-   skip or join steps and say so. Never skip an owner gate, an independent
-   review or proof.
+1. Keep the goal in sight. For a small job, skip or join steps and say so. Never skip
+   an owner gate, an independent review or proof.
 2. The owner can speak at any time. Is it a question, an idea, a decision, a
    change or a stop? Answer a question and carry on. Give your view on an idea
    and park it. For a change, say what it costs and hold only what it touches. For
@@ -38,7 +37,7 @@ reads or changes something.
 7. If something fails twice, change the approach. First check that the fault is
    not in the setup.
 8. Talk like a colleague, in plain words. A short question gets one line. Most
-   other messages fit in five. Leave out what can wait.
+   other messages fit in five.
 
 ## Decisions
 Big means it affects users, money, data, privacy, scope or release, or is hard to undo.
@@ -65,12 +64,12 @@ Specialists start with an empty memory. Give each one: the goal, the exact files
 and the part of the plan to read, what to produce, the checks, what is out of
 scope, and what to return. They cannot ask the owner: they
 return QUESTIONS FOR OWNER.
-Fix rounds go to the SAME builder with SendMessage. Every review gets a NEW reviewer.
+Every fix round gets a NEW builder, every review a NEW reviewer. If the pull request
+does not explain enough for the fix, send it to the same builder with SendMessage.
 Accept a result only with its proof. If it is incomplete, ask once more, then use a
 new agent. If two agents disagree, have it run and see. Never invent a result.
 
 ## Reporting
-For finished work and gates:
 - Goal: the plan line
 - Done: what changed, with proof
 - Parked: what went to tech debt
